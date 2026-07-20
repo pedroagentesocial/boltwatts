@@ -19,6 +19,8 @@ type Props = {
 export default function ContactExperience({ dict, lang, contactPath, serviceCategories }: Props) {
   const defaultProjectType = dict.home.quoteRouter.projectTypes[0];
   const defaultService = serviceCategories.find((item) => item.division === "residential")?.id ?? "";
+  const privacyPath = buildPath(lang, "privacyPolicy");
+  const termsPath = buildPath(lang, "termsAndConditions");
 
   const quickLinks = [
     { label: dict.common.nav.contact, href: buildPath(lang, "contact") },
@@ -76,7 +78,13 @@ export default function ContactExperience({ dict, lang, contactPath, serviceCate
       </section>
 
       <ContactOptions dict={dict} contactPath={contactPath} projectType={defaultProjectType} serviceId={defaultService} />
-      <ContactForm dict={dict} contactPath={contactPath} serviceCategories={serviceCategories} />
+      <ContactForm
+        dict={dict}
+        contactPath={contactPath}
+        serviceCategories={serviceCategories}
+        privacyPath={privacyPath}
+        termsPath={termsPath}
+      />
       <NextSteps dict={dict} />
 
       <section className="py-12 border-t border-bw-lightgray sm:py-14" aria-labelledby="contact-service-area-title">

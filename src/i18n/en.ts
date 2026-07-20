@@ -1,6 +1,7 @@
 export const en = {
   common: {
     brand: "BoltWatts",
+    comingSoon: "Coming soon",
     nav: {
       home: "Home",
       services: "Services",
@@ -28,6 +29,7 @@ export const en = {
     },
     cta: {
       schedule: "Schedule Service",
+      scheduleAppointment: "Schedule an Appointment",
       requestQuote: "Request a Quote",
       call: "Call Now"
     },
@@ -46,7 +48,7 @@ export const en = {
       emailLabel: "Email",
       hoursLabel: "Hours",
       serviceAreaLabel: "Service area",
-      serviceAreaValue: "Utah",
+      serviceAreaValue: "Coming soon",
       openExternal: "external link",
       socialLinks: {
         youtube: "YouTube",
@@ -1340,14 +1342,39 @@ export const en = {
       reset: "Send another message",
       routeAnother: "Route another request",
       successTitle: "Thanks for your message",
-      successText: "Your request was captured in this demo flow. You can route another request below.",
+      successText: "Your request was sent successfully. Our team will contact you shortly.",
       externalNote: "Continue to the right team",
       externalContinue: "Continue",
       externalBack: "Back",
       honeypotLabel: "Company",
+      legal: {
+        smsConsentText:
+          "By submitting this form, I agree to receive SMS messages from BoltWatts regarding my accident assistance request, case updates, and appointment coordination. Message frequency may vary. Message and data rates may apply. Reply STOP to opt out.",
+        linksPrefix: "I also agree to the",
+        privacyLabel: "Privacy Policy",
+        andLabel: "and",
+        termsLabel: "Terms & Conditions"
+      },
+      placeholders: {
+        fullName: "e.g. John Smith",
+        email: "e.g. john@email.com",
+        phone: "e.g. (801) 555-1234",
+        message: "Optional: Tell us about your project"
+      },
+      requirements: {
+        prefix: "Complete required fields to enable send:",
+        consentLabel: "consent checkbox"
+      },
+      popup: {
+        successTitle: "Message sent",
+        successMessage: "Your request was sent successfully. We will contact you soon.",
+        errorTitle: "Could not send message",
+        errorMessage: "We could not complete your request.",
+        close: "Close"
+      },
       fields: {
         fullName: "Full name",
-        phone: "Phone (optional)",
+        phone: "Phone",
         email: "Email",
         preferredContact: "Preferred contact method",
         division: "Division",
@@ -1369,8 +1396,13 @@ export const en = {
       validation: {
         requiredField: "This field is required.",
         invalidEmail: "Enter a valid email address.",
+        invalidPhone: "Enter a valid phone number.",
+        consentRequired: "You must accept the consent message and legal terms before submitting.",
         honeypot: "Submission blocked.",
-        rateLimit: "Please wait a moment before sending another message."
+        rateLimit: "Please wait a moment before sending another message.",
+        submitFailed: "We could not send your request right now. Please try again in a moment.",
+        webhookUnavailable: "Contact form is temporarily unavailable. Please try again later.",
+        webhookStatus: "Webhook rejected the request (status {{status}})."
       }
     },
     nextSteps: {
@@ -1443,14 +1475,14 @@ export const en = {
     tableOfContents: "Table of contents",
     contactTitle: "Contact us",
     placeholders: {
-      companyLegalName: "COMPANY_LEGAL_NAME",
-      contactEmail: "CONTACT_EMAIL",
-      contactPhone: "CONTACT_PHONE",
-      businessAddress: "BUSINESS_ADDRESS",
-      effectiveDate: "EFFECTIVE_DATE",
-      lastUpdated: "LAST_UPDATED",
-      websiteUrl: "WEBSITE_URL",
-      jurisdiction: "JURISDICTION"
+      companyLegalName: "Legal name",
+      contactEmail: "Email",
+      contactPhone: "Phone",
+      businessAddress: "Address",
+      effectiveDate: "Effective date",
+      lastUpdated: "Last updated",
+      websiteUrl: "Website",
+      jurisdiction: "Jurisdiction"
     },
     privacy: {
       title: "Privacy Policy Template | Placeholder",
@@ -1464,7 +1496,7 @@ export const en = {
           title: "Introduction and scope",
           paragraphs: [
             "This policy is provided as a template and is not legal advice.",
-            "It applies to website interactions, quote requests, and general communications connected to the website identified by WEBSITE_URL."
+            "It applies to website interactions, quote requests, and general communications connected to this website."
           ]
         },
         {
@@ -1549,7 +1581,7 @@ export const en = {
           title: "Changes to this policy",
           paragraphs: [
             "This template may be revised as website practices evolve.",
-            "Updates should include a refreshed LAST_UPDATED value."
+            "Updates should include a refreshed last-updated date."
           ]
         },
         {
@@ -1570,7 +1602,7 @@ export const en = {
           id: "introduction",
           title: "Introduction and acceptance",
           paragraphs: [
-            "By using WEBSITE_URL, users acknowledge these template terms as a draft framework.",
+            "By using this website, users acknowledge these template terms as a draft framework.",
             "Final enforceable terms require customization and legal review."
           ]
         },
@@ -1659,14 +1691,14 @@ export const en = {
           id: "governing-law",
           title: "Governing law and dispute resolution",
           paragraphs: [
-            "Final governing law and dispute procedures should be defined using the placeholder jurisdiction JURISDICTION after legal review."
+            "Final governing law and dispute procedures should be defined with the applicable jurisdiction after legal review."
           ]
         },
         {
           id: "changes-to-terms",
           title: "Changes to terms",
           paragraphs: [
-            "Terms may be revised over time, with LAST_UPDATED indicating the latest template revision."
+            "Terms may be revised over time, with the last-updated date indicating the latest template revision."
           ]
         },
         {

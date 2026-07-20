@@ -1,6 +1,7 @@
 export const es = {
   common: {
     brand: "BoltWatts",
+    comingSoon: "Próximamente",
     nav: {
       home: "Inicio",
       services: "Servicios",
@@ -28,6 +29,7 @@ export const es = {
     },
     cta: {
       schedule: "Agendar servicio",
+      scheduleAppointment: "Agenda una cita",
       requestQuote: "Solicitar cotización",
       call: "Llamar"
     },
@@ -46,7 +48,7 @@ export const es = {
       emailLabel: "Correo",
       hoursLabel: "Horario",
       serviceAreaLabel: "Área de servicio",
-      serviceAreaValue: "Utah",
+      serviceAreaValue: "Próximamente",
       openExternal: "enlace externo",
       socialLinks: {
         youtube: "YouTube",
@@ -1340,14 +1342,39 @@ export const es = {
       reset: "Enviar otro mensaje",
       routeAnother: "Enrutar otra solicitud",
       successTitle: "Gracias por tu mensaje",
-      successText: "Tu solicitud se guardó en este flujo de demostración. Puedes enrutar otra solicitud abajo.",
+      successText: "Tu solicitud fue enviada correctamente. Nuestro equipo te contactará pronto.",
       externalNote: "Continuar al equipo correcto",
       externalContinue: "Continuar",
       externalBack: "Volver",
       honeypotLabel: "Empresa",
+      legal: {
+        smsConsentText:
+          "Al enviar este formulario, acepto recibir mensajes SMS de BoltWatts sobre mi solicitud de asistencia por accidente, actualizaciones de mi caso y coordinación de citas. La frecuencia de mensajes puede variar. Pueden aplicarse tarifas de mensajes y datos. Responde STOP para cancelar.",
+        linksPrefix: "También acepto la",
+        privacyLabel: "Política de privacidad",
+        andLabel: "y los",
+        termsLabel: "Términos y condiciones"
+      },
+      placeholders: {
+        fullName: "Ejemplo: Juan Pérez",
+        email: "Ejemplo: juan@email.com",
+        phone: "Ejemplo: (801) 555-1234",
+        message: "Opcional: Cuéntanos sobre tu proyecto"
+      },
+      requirements: {
+        prefix: "Completa los requisitos para habilitar el envío:",
+        consentLabel: "checkbox de consentimiento"
+      },
+      popup: {
+        successTitle: "Mensaje enviado",
+        successMessage: "Tu solicitud fue enviada correctamente. Te contactaremos pronto.",
+        errorTitle: "No se pudo enviar el mensaje",
+        errorMessage: "No pudimos completar tu solicitud.",
+        close: "Cerrar"
+      },
       fields: {
         fullName: "Nombre completo",
-        phone: "Teléfono (opcional)",
+        phone: "Teléfono",
         email: "Correo electrónico",
         preferredContact: "Método de contacto preferido",
         division: "División",
@@ -1369,8 +1396,13 @@ export const es = {
       validation: {
         requiredField: "Este campo es obligatorio.",
         invalidEmail: "Ingresa un correo válido.",
+        invalidPhone: "Ingresa un número de teléfono válido.",
+        consentRequired: "Debes aceptar el mensaje de consentimiento y los términos legales para enviar.",
         honeypot: "Envío bloqueado.",
-        rateLimit: "Espera un momento antes de enviar otro mensaje."
+        rateLimit: "Espera un momento antes de enviar otro mensaje.",
+        submitFailed: "No pudimos enviar tu solicitud en este momento. Inténtalo de nuevo en unos minutos.",
+        webhookUnavailable: "El formulario está temporalmente no disponible. Inténtalo más tarde.",
+        webhookStatus: "El webhook rechazó la solicitud (estado {{status}})."
       }
     },
     nextSteps: {
@@ -1443,14 +1475,14 @@ export const es = {
     tableOfContents: "Tabla de contenido",
     contactTitle: "Contáctanos",
     placeholders: {
-      companyLegalName: "COMPANY_LEGAL_NAME",
-      contactEmail: "CONTACT_EMAIL",
-      contactPhone: "CONTACT_PHONE",
-      businessAddress: "BUSINESS_ADDRESS",
-      effectiveDate: "EFFECTIVE_DATE",
-      lastUpdated: "LAST_UPDATED",
-      websiteUrl: "WEBSITE_URL",
-      jurisdiction: "JURISDICTION"
+      companyLegalName: "Nombre legal",
+      contactEmail: "Correo",
+      contactPhone: "Teléfono",
+      businessAddress: "Dirección",
+      effectiveDate: "Fecha de vigencia",
+      lastUpdated: "Última actualización",
+      websiteUrl: "Sitio web",
+      jurisdiction: "Jurisdicción"
     },
     privacy: {
       title: "Plantilla de Política de privacidad | Placeholder",
@@ -1464,7 +1496,7 @@ export const es = {
           title: "Introducción y alcance",
           paragraphs: [
             "Esta política se proporciona como plantilla y no es asesoría legal.",
-            "Aplica a interacciones del sitio, solicitudes de cotización y comunicaciones generales relacionadas con el sitio identificado como WEBSITE_URL."
+            "Aplica a interacciones del sitio, solicitudes de cotización y comunicaciones generales relacionadas con este sitio web."
           ]
         },
         {
@@ -1549,7 +1581,7 @@ export const es = {
           title: "Cambios a esta política",
           paragraphs: [
             "Esta plantilla puede revisarse conforme evolucionen las prácticas del sitio.",
-            "Las actualizaciones deben incluir un valor LAST_UPDATED renovado."
+            "Las actualizaciones deben incluir una fecha de última actualización renovada."
           ]
         },
         {
@@ -1570,7 +1602,7 @@ export const es = {
           id: "introduction",
           title: "Introducción y aceptación",
           paragraphs: [
-            "Al usar WEBSITE_URL, las personas reconocen estos términos plantilla como un marco preliminar.",
+            "Al usar este sitio web, las personas reconocen estos términos plantilla como un marco preliminar.",
             "Los términos definitivos exigibles requieren personalización y revisión legal."
           ]
         },
@@ -1659,14 +1691,14 @@ export const es = {
           id: "governing-law",
           title: "Ley aplicable y resolución de disputas",
           paragraphs: [
-            "La ley aplicable y los procedimientos de disputa finales deben definirse usando el placeholder de jurisdicción JURISDICTION tras revisión legal."
+            "La ley aplicable y los procedimientos de disputa finales deben definirse con la jurisdicción correspondiente tras revisión legal."
           ]
         },
         {
           id: "changes-to-terms",
           title: "Cambios a los términos",
           paragraphs: [
-            "Los términos pueden revisarse con el tiempo, y LAST_UPDATED debe indicar la revisión más reciente de la plantilla."
+            "Los términos pueden revisarse con el tiempo, y la fecha de última actualización debe indicar la revisión más reciente de la plantilla."
           ]
         },
         {

@@ -63,6 +63,7 @@ const mainClass = showQuoteRouter ? "container-responsive pb-10" : "container-re
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>document.documentElement.classList.add("js-anim");</script>
     <meta name="description" content={description} />
     <link rel="icon" type="image/png" href={logoPath} />
     <link rel="apple-touch-icon" href={logoPath} />
@@ -98,18 +99,29 @@ const mainClass = showQuoteRouter ? "container-responsive pb-10" : "container-re
     </main>
     <Footer lang={lang} dict={dict} />
     <script is:inline>
-      const animatedSections = document.querySelectorAll('[data-animate]');
-      animatedSections.forEach((el) => {
-        el.setAttribute('data-state', 'hidden');
-      });
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.setAttribute('data-state', 'visible');
-          }
-        });
-      }, { threshold: 0.2 });
-      animatedSections.forEach((el) => observer.observe(el));
+      (function () {
+        const items = Array.from(document.querySelectorAll('[data-animate]'));
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (reduce || !('IntersectionObserver' in window)) {
+          items.forEach((el) => el.classList.add('is-visible'));
+        } else {
+          const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              const el = entry.target;
+              const parent = el.parentElement;
+              const siblings = parent
+                ? Array.from(parent.children).filter((child) => child.hasAttribute('data-animate'))
+                : [el];
+              const index = Math.max(0, siblings.indexOf(el));
+              el.style.transitionDelay = Math.min(index * 90, 540) + 'ms';
+              el.classList.add('is-visible');
+              observer.unobserve(el);
+            });
+          }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+          items.forEach((el) => observer.observe(el));
+        }
+      })();
       document.querySelectorAll('img').forEach((img) => {
         if (img.dataset.priority === 'true') {
           img.loading = 'eager';

@@ -26,16 +26,15 @@ export default function ContactOptions({ dict, contactPath, projectType, service
           className="rounded-2xl border border-white/30 bg-white/95 p-5 shadow-[0_12px_32px_rgba(3,25,52,0.15)] transition hover:-translate-y-0.5 hover:shadow-[0_16px_40px_rgba(3,25,52,0.2)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80"
         >
           <p className="text-sm font-semibold text-bw-navy">{dict.contactPage.options.callTitle}</p>
-          <p className="mt-2 text-sm text-bw-gray">{siteConfig.phoneDisplay}</p>
+          <p className="mt-2 text-sm text-bw-gray">{dict.common.comingSoon}</p>
         </a>
 
-        <a
-          href={`mailto:${siteConfig.email}`}
-          className="rounded-2xl border border-white/30 bg-white/95 p-5 shadow-[0_12px_32px_rgba(3,25,52,0.15)] transition hover:-translate-y-0.5 hover:shadow-[0_16px_40px_rgba(3,25,52,0.2)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80"
+        <div
+          className="rounded-2xl border border-white/30 bg-white/95 p-5 shadow-[0_12px_32px_rgba(3,25,52,0.15)]"
         >
           <p className="text-sm font-semibold text-bw-navy">{dict.contactPage.options.emailTitle}</p>
-          <p className="mt-2 text-sm text-bw-gray">{siteConfig.email}</p>
-        </a>
+          <p className="mt-2 text-sm text-bw-gray">{dict.common.comingSoon}</p>
+        </div>
 
         <div className="rounded-2xl border border-white/30 bg-white/95 p-5 shadow-[0_12px_32px_rgba(3,25,52,0.15)]">
           <p className="text-sm font-semibold text-bw-navy">{dict.contactPage.options.socialTitle}</p>

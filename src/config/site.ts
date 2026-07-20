@@ -8,7 +8,9 @@ export const siteConfig = {
   WEBSITE_URL: "WEBSITE_URL",
   JURISDICTION: "JURISDICTION",
   phoneDisplay: "PHONE_PLACEHOLDER",
-  phoneHref: "tel:PHONE_PLACEHOLDER",
+  // Sin teléfono aún: dejamos el href indefinido para que los botones "Llamar"
+  // queden inertes (no marcan a un placeholder) hasta tener el número real.
+  phoneHref: undefined as string | undefined,
   phoneNumber: "PHONE_PLACEHOLDER",
   email: "EMAIL_PLACEHOLDER",
   hoursDisplay: "HOURS_PLACEHOLDER",

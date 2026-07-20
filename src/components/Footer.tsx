@@ -134,9 +134,9 @@ export default function Footer({ lang, dict }: Props) {
           <div>
             <p className="font-semibold text-white">{dict.common.footer.contactTitle}</p>
             <div className="mt-3 space-y-2 text-white/80">
-              <p aria-label={dict.common.footer.phoneLabel}>☎ {siteConfig.phoneDisplay}</p>
-              <p aria-label={dict.common.footer.emailLabel}>✉ {siteConfig.email}</p>
-              <p aria-label={dict.common.footer.hoursLabel}>🕒 {siteConfig.hoursDisplay}</p>
+              <p aria-label={dict.common.footer.phoneLabel}>☎ {dict.common.comingSoon}</p>
+              <p aria-label={dict.common.footer.emailLabel}>✉ {dict.common.comingSoon}</p>
+              <p aria-label={dict.common.footer.hoursLabel}>🕒 {dict.common.comingSoon}</p>
               <p aria-label={dict.common.footer.serviceAreaLabel}>⌖ {dict.common.footer.serviceAreaValue}</p>
             </div>
             <div className="mt-4 flex items-center gap-2">

@@ -31,8 +31,7 @@ export default function ImageCard({ src, alt, className = "", fallbackLabel }: P
   }
 
   return (
-    <picture className={`block overflow-hidden ${className}`}>
-      <source srcSet={normalizedSrc} type="image/svg+xml" />
+    <div className={`block overflow-hidden ${className}`}>
       <img
         src={normalizedSrc}
         alt={alt}
@@ -41,6 +40,6 @@ export default function ImageCard({ src, alt, className = "", fallbackLabel }: P
         className="h-full w-full object-cover"
         onError={() => setIsBroken(true)}
       />
-    </picture>
+    </div>
   );
 }

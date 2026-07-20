@@ -28,6 +28,9 @@
   }
   html {
     color-scheme: light;
+    /* clip (not hidden) contains the full-bleed hero's 100vw without adding a
+       horizontal scrollbar, and unlike `hidden` it doesn't break the sticky header */
+    overflow-x: clip;
   }
   body {
     font-family: var(--font-primary);
@@ -56,5 +59,28 @@
 
   .font-script {
     font-family: var(--font-script);
+  }
+}
+
+/*
+ * Scroll-reveal system.
+ * Elements marked with `data-animate` fade + rise into place as they enter the
+ * viewport (observer in BaseLayout adds `.is-visible`). Uses the `translate`
+ * property, not `transform`, so it never collides with a card's hover lift.
+ * Gated on `.js-anim` so content stays visible without JS, and disabled for
+ * users who prefer reduced motion.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  .js-anim [data-animate] {
+    opacity: 0;
+    translate: 0 1.5rem;
+    transition:
+      opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+      translate 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .js-anim [data-animate].is-visible {
+    opacity: 1;
+    translate: none;
   }
 }

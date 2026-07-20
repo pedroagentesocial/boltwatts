@@ -1,6 +1,7 @@
 import { useState } from "react";
 import type { Dictionary, Lang } from "../../i18n/config";
 import { buildPath, withBasePath } from "../../i18n/config";
+import { testimonialAvatar } from "../../lib/testimonialAvatars";
 import { siteConfig } from "../../config/site";
 import ImageCard from "../hub/ImageCard";
 import ValuesGrid from "./ValuesGrid";
@@ -34,7 +35,7 @@ export default function AboutExperience({ dict, lang, contactPath }: Props) {
 
   const testimonialItems = dict.aboutPage.testimonials.items.map((item, index) => ({
     ...item,
-    avatar: withBasePath(`/images/testimonial-avatar-${(index % 3) + 1}.svg`),
+    avatar: testimonialAvatar(index),
   }));
 
   return (
@@ -67,7 +68,7 @@ export default function AboutExperience({ dict, lang, contactPath }: Props) {
               </div>
             </div>
             <ImageCard
-              src={withBasePath("/images/Residential-layout-refresh.jpg")}
+              src={withBasePath("/images/opt/Residential-layout-refresh.webp")}
               alt={dict.aboutPage.hero.imageAlt}
               fallbackLabel={dict.home.imageFallback}
               className="h-64 w-full rounded-2xl border border-white/30 shadow-[0_12px_32px_rgba(3,25,52,0.16)] sm:h-72"

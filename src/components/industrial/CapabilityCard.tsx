@@ -62,7 +62,7 @@ export default function CapabilityCard({
   placeholderLabel,
 }: Props) {
   return (
-    <article className="overflow-hidden rounded-2xl border border-white/35 bg-white/95 shadow-[0_12px_32px_rgba(3,25,52,0.15)] transition motion-safe:duration-300 hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(3,25,52,0.2)] focus-within:ring-2 focus-within:ring-white/80">
+    <article data-animate className="overflow-hidden rounded-2xl border border-white/35 bg-white/95 shadow-[0_12px_32px_rgba(3,25,52,0.15)] transition motion-safe:duration-300 hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(3,25,52,0.2)] focus-within:ring-2 focus-within:ring-white/80">
       <ImageCard src={image} alt={title} fallbackLabel={placeholderLabel} className="h-40 w-full border-b border-bw-lightgray sm:h-48" />
       <div className="p-5">
         <div className="flex flex-wrap items-center gap-2">

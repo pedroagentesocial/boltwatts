@@ -36,7 +36,7 @@ export default function ProjectCard({
   const caseStudyHref = `${buildPath(lang, "projects")}/${slug}`;
 
   return (
-    <article className="group overflow-hidden rounded-2xl border border-white/35 bg-white/95 shadow-[0_12px_32px_rgba(3,25,52,0.15)] transition motion-safe:duration-300 hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(3,25,52,0.2)] focus-within:ring-2 focus-within:ring-white/80">
+    <article data-animate className="group overflow-hidden rounded-2xl border border-white/35 bg-white/95 shadow-[0_12px_32px_rgba(3,25,52,0.15)] transition motion-safe:duration-300 hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(3,25,52,0.2)] focus-within:ring-2 focus-within:ring-white/80">
       <div className="overflow-hidden border-b border-bw-lightgray">
         <ImageCard src={image} alt={title} fallbackLabel={placeholderLabel} className="h-40 w-full transition motion-safe:duration-300 group-hover:scale-[1.02] sm:h-56" />
       </div>

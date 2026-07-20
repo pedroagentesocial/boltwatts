@@ -24,7 +24,7 @@ export const homeServiceCards: HomeServiceCard[] = [
     serviceId: "residential-remodeling",
     division: "residential",
     destination: { type: "internal", route: "services", query: { division: "residential" } },
-    image: media("/images/residential-remodeling.jpg"),
+    image: media("/images/opt/residential-remodeling.webp"),
     tags: ["renovation", "planning"],
   },
   {
@@ -32,7 +32,7 @@ export const homeServiceCards: HomeServiceCard[] = [
     serviceId: "home-additions",
     division: "residential",
     destination: { type: "internal", route: "services", query: { division: "residential" } },
-    image: media("/images/home-additions.jpg"),
+    image: media("/images/opt/home-additions.webp"),
     tags: ["buildout", "planning"],
   },
   {
@@ -40,7 +40,7 @@ export const homeServiceCards: HomeServiceCard[] = [
     serviceId: "maintenance-plans",
     division: "residential",
     destination: { type: "internal", route: "maintenance" },
-    image: media("/images/maintence-plan.jpg"),
+    image: media("/images/opt/maintence-plan.webp"),
     tags: ["maintenance", "planning"],
   },
   {
@@ -48,7 +48,7 @@ export const homeServiceCards: HomeServiceCard[] = [
     serviceId: "tenant-buildouts",
     division: "commercial",
     destination: { type: "internal", route: "services", query: { division: "commercial" } },
-    image: media("/images/tenant-buildots.jpg"),
+    image: media("/images/opt/tenant-buildots.webp"),
     tags: ["buildout", "planning"],
   },
   {
@@ -56,7 +56,7 @@ export const homeServiceCards: HomeServiceCard[] = [
     serviceId: "office-renovations",
     division: "commercial",
     destination: { type: "internal", route: "services", query: { division: "commercial" } },
-    image: media("/images/office-renovations.jpg"),
+    image: media("/images/opt/office-renovations.webp"),
     tags: ["renovation", "buildout"],
   },
   {
@@ -64,7 +64,7 @@ export const homeServiceCards: HomeServiceCard[] = [
     serviceId: "project-management",
     division: "commercial",
     destination: { type: "internal", route: "services", query: { division: "commercial" } },
-    image: media("/images/project-management.jpg"),
+    image: media("/images/opt/project-management.webp"),
     tags: ["planning", "maintenance"],
   },
   {
@@ -72,7 +72,7 @@ export const homeServiceCards: HomeServiceCard[] = [
     serviceId: "facility-upgrades",
     division: "industrial",
     destination: { type: "internal", route: "industrial" },
-    image: media("/images/facilities-upgrades.jpg"),
+    image: media("/images/opt/facilities-upgrades.webp"),
     tags: ["renovation", "maintenance"],
   },
   {
@@ -80,7 +80,7 @@ export const homeServiceCards: HomeServiceCard[] = [
     serviceId: "safety-retrofits",
     division: "industrial",
     destination: { type: "internal", route: "industrial" },
-    image: media("/images/safety-retrofits.jpg"),
+    image: media("/images/opt/safety-retrofits.webp"),
     tags: ["maintenance", "planning"],
   },
   {
@@ -88,7 +88,7 @@ export const homeServiceCards: HomeServiceCard[] = [
     serviceId: "shutdown-planning",
     division: "industrial",
     destination: { type: "internal", route: "industrial" },
-    image: media("/images/shutdown-planning.jpg"),
+    image: media("/images/opt/shutdown-planning.webp"),
     tags: ["planning", "buildout"],
   },
 ];
@@ -100,7 +100,7 @@ export const divisionFeaturedCards: Record<HomeDivisionId, string[]> = {
 };
 
 export const projectPreviewImages = [
-  media("/images/home-additions.jpg"),
-  media("/images/project-management.jpg"),
-  media("/images/safety-retrofits.jpg"),
+  media("/images/opt/home-additions.webp"),
+  media("/images/opt/project-management.webp"),
+  media("/images/opt/safety-retrofits.webp"),
 ] as const;

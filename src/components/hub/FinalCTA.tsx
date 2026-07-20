@@ -17,7 +17,7 @@ type Props = {
   quickLinksTitle: string;
   socialTitle: string;
   contactPath: string;
-  phoneHref: string;
+  phoneHref?: string;
   socials: SocialItem[];
   quickLinks: QuickLink[];
   quoteProjectType?: string;
@@ -79,6 +79,7 @@ export default function FinalCTA({
                 </a>
                 <a
                   href={phoneHref}
+                  aria-disabled={phoneHref ? undefined : true}
                   className="inline-flex w-full items-center justify-center rounded-full bg-bw-secondary px-5 py-2.5 text-sm font-semibold text-white shadow transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bw-secondary/60 sm:w-auto"
                 >
                   {callLabel}

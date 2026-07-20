@@ -58,7 +58,7 @@ export default function ServiceCard({
   placeholderLabel,
 }: Props) {
   return (
-    <article className="overflow-hidden rounded-2xl border border-bw-lightgray bg-white shadow-[0_12px_32px_rgba(3,25,52,0.12)] transition motion-safe:duration-300 hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(3,25,52,0.18)] focus-within:ring-2 focus-within:ring-bw-primary/60">
+    <article data-animate className="overflow-hidden rounded-2xl border border-bw-lightgray bg-white shadow-[0_12px_32px_rgba(3,25,52,0.12)] transition motion-safe:duration-300 hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(3,25,52,0.18)] focus-within:ring-2 focus-within:ring-bw-primary/60">
       <ImageCard
         src={image}
         alt={title}
