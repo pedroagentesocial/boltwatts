@@ -1,5 +1,4 @@
 import { buildPath, type Lang } from "../i18n/config";
-import { destinationUrls } from "../config/destinationUrls";
 
 export type DivisionId = "residential" | "commercial" | "industrial" | "specialty";
 export type ServiceCategoryId =
@@ -58,15 +57,17 @@ export const hubDivisions: HubDivision[] = [
   {
     id: "residential",
     detailsDestination: {
-      type: "external",
-      url: destinationUrls.divisions.residential,
+      type: "internal",
+      route: "services",
+      query: { division: "residential" },
     },
   },
   {
     id: "commercial",
     detailsDestination: {
-      type: "external",
-      url: destinationUrls.divisions.commercial,
+      type: "internal",
+      route: "services",
+      query: { division: "commercial" },
     },
   },
   {
@@ -79,8 +80,8 @@ export const hubDivisions: HubDivision[] = [
   {
     id: "specialty",
     detailsDestination: {
-      type: "external",
-      url: destinationUrls.divisions.specialty,
+      type: "internal",
+      route: "contact",
     },
   },
 ];
@@ -134,8 +135,9 @@ export const hubServiceCategories: HubServiceCategory[] = [
     id: "project-management",
     division: "commercial",
     destination: {
-      type: "external",
-      url: destinationUrls.services.projectManagement,
+      type: "internal",
+      route: "services",
+      query: { division: "commercial" },
     },
   },
   {
@@ -166,8 +168,8 @@ export const hubServiceCategories: HubServiceCategory[] = [
     id: "partner-brands",
     division: "specialty",
     destination: {
-      type: "external",
-      url: destinationUrls.services.partnerBrands,
+      type: "internal",
+      route: "contact",
     },
   },
 ];

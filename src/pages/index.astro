@@ -1,5 +1,6 @@
 ---
 import { defaultLang, getDictionary } from "../i18n/config";
+import { isIndexable } from "../config/site";
 const fallback = `./${defaultLang}`;
 const dict = getDictionary(defaultLang);
 ---
@@ -9,6 +10,7 @@ const dict = getDictionary(defaultLang);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {!isIndexable && <meta name="robots" content="noindex" />}
     <title>{dict.common.redirect.title}</title>
     <meta http-equiv="refresh" content={`0; url=${fallback}`} />
   </head>

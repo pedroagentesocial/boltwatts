@@ -1,5 +1,4 @@
 import type { HubDestination, ServiceCategoryId, ServiceId } from "./hub";
-import { destinationUrls } from "../config/destinationUrls";
 import { withBasePath } from "../i18n/config";
 
 export type ServicesDivision = "residential" | "commercial" | "industrial";
@@ -72,7 +71,7 @@ export const servicesCatalog: ServiceCatalogItem[] = [
     id: "project-management",
     categoryId: "project-management",
     division: "commercial",
-    destination: { type: "external", url: destinationUrls.services.projectManagement },
+    destination: { type: "internal", route: "services", query: { division: "commercial" } },
     image: media("/images/opt/project-management.webp"),
     tags: ["planning", "maintenance"],
     popularity: 6,

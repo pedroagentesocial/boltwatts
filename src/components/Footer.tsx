@@ -1,6 +1,7 @@
 import React from "react";
 import { buildPath, withBasePath, type Dictionary, type Lang } from "../i18n/config";
 import { siteConfig } from "../config/site";
+import { socialItems } from "../lib/socials";
 
 type Props = {
   lang: Lang;
@@ -30,6 +31,7 @@ export default function Footer({ lang, dict }: Props) {
     commercial: dict.home.divisionRouter.cards.commercial.title,
     industrial: dict.home.divisionRouter.cards.industrial.title,
   };
+  const socials = socialItems(dict);
   const routeAttrs = { "data-quote-open": "true" };
 
   return (
@@ -69,15 +71,6 @@ export default function Footer({ lang, dict }: Props) {
               <img src={withBasePath("/images/logo.png")} alt={dict.common.brand} className="h-12 w-auto object-contain brightness-0 invert" />
             </a>
             <p className="mt-3 max-w-sm text-sm text-white/80">{dict.common.footer.brandDescription}</p>
-            <a
-              href={siteConfig.GOOGLE_REVIEWS_URL}
-              target="_blank"
-              rel="noreferrer"
-              aria-label={dict.common.googleReviews.openLabel}
-              className="mt-4 inline-flex items-center rounded-full border border-red-300/45 bg-white px-3 py-1.5 text-xs font-semibold text-bw-navy transition motion-safe:duration-300 hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-300"
-            >
-              <img src={withBasePath("/images/logos/google-reviews.svg")} alt={dict.common.googleReviews.badgeLabel} className="h-5 w-auto" />
-            </a>
           </div>
 
           <div>
@@ -139,36 +132,20 @@ export default function Footer({ lang, dict }: Props) {
               <p aria-label={dict.common.footer.hoursLabel}>🕒 {dict.common.comingSoon}</p>
               <p aria-label={dict.common.footer.serviceAreaLabel}>⌖ {dict.common.footer.serviceAreaValue}</p>
             </div>
-            <div className="mt-4 flex items-center gap-2">
-              <a
-                href={siteConfig.socialLinks.facebook}
-                aria-label={`${dict.common.footer.socialLinks.facebook} ${dict.common.footer.openExternal}`}
-                className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/30 text-xs font-semibold text-white transition motion-safe:duration-300 hover:border-red-300 hover:bg-red-500/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-300"
-              >
-                f
-              </a>
-              <a
-                href={siteConfig.socialLinks.instagram}
-                aria-label={`${dict.common.footer.socialLinks.instagram} ${dict.common.footer.openExternal}`}
-                className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/30 text-xs font-semibold text-white transition motion-safe:duration-300 hover:border-red-300 hover:bg-red-500/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-300"
-              >
-                i
-              </a>
-              <a
-                href={siteConfig.socialLinks.linkedin}
-                aria-label={`${dict.common.footer.socialLinks.linkedin} ${dict.common.footer.openExternal}`}
-                className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/30 text-[10px] font-semibold text-white transition motion-safe:duration-300 hover:border-red-300 hover:bg-red-500/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-300"
-              >
-                in
-              </a>
-              <a
-                href={siteConfig.socialLinks.youtube}
-                aria-label={`${dict.common.footer.socialLinks.youtube} ${dict.common.footer.openExternal}`}
-                className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/30 text-xs font-semibold text-white transition motion-safe:duration-300 hover:border-red-300 hover:bg-red-500/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-300"
-              >
-                ▶
-              </a>
-            </div>
+            {socials.length > 0 ? (
+              <div className="mt-4 flex items-center gap-2">
+                {socials.map((social) => (
+                  <a
+                    key={social.id}
+                    href={social.href}
+                    aria-label={`${social.label} ${dict.common.footer.openExternal}`}
+                    className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/30 text-xs font-semibold text-white transition motion-safe:duration-300 hover:border-red-300 hover:bg-red-500/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-300"
+                  >
+                    {social.label.charAt(0)}
+                  </a>
+                ))}
+              </div>
+            ) : null}
           </div>
         </div>
 

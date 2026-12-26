@@ -1,12 +1,11 @@
 import { useState } from "react";
 import type { Dictionary, Lang } from "../../i18n/config";
 import { buildPath, withBasePath } from "../../i18n/config";
-import { testimonialAvatar } from "../../lib/testimonialAvatars";
 import { siteConfig } from "../../config/site";
+import { socialItems } from "../../lib/socials";
 import ImageCard from "../hub/ImageCard";
 import ValuesGrid from "./ValuesGrid";
 import HowWeWork from "../services/HowWeWork";
-import Testimonials from "../hub/Testimonials";
 import FinalCTA from "../hub/FinalCTA";
 
 type Props = {
@@ -26,17 +25,7 @@ export default function AboutExperience({ dict, lang, contactPath }: Props) {
     { label: dict.common.nav.contact, href: buildPath(lang, "contact") },
   ];
 
-  const socialItems = [
-    { id: "facebook" as const, label: dict.home.finalCta.socialLabels.facebook, href: siteConfig.socialLinks.facebook },
-    { id: "instagram" as const, label: dict.home.finalCta.socialLabels.instagram, href: siteConfig.socialLinks.instagram },
-    { id: "linkedin" as const, label: dict.home.finalCta.socialLabels.linkedin, href: siteConfig.socialLinks.linkedin },
-    { id: "youtube" as const, label: dict.home.finalCta.socialLabels.youtube, href: siteConfig.socialLinks.youtube },
-  ];
-
-  const testimonialItems = dict.aboutPage.testimonials.items.map((item, index) => ({
-    ...item,
-    avatar: testimonialAvatar(index),
-  }));
+  const socials = socialItems(dict);
 
   return (
     <>
@@ -167,25 +156,6 @@ export default function AboutExperience({ dict, lang, contactPath }: Props) {
         </div>
       </section>
 
-      <Testimonials
-        title={dict.aboutPage.testimonials.title}
-        subtitle={dict.aboutPage.testimonials.subtitle}
-        reviewsBadgeLabel={dict.common.googleReviews.badgeLabel}
-        reviewsMicrocopy={dict.common.googleReviews.microcopy}
-        reviewsLinkLabel={dict.common.googleReviews.linkLabel}
-        reviewsAriaLabel={dict.common.googleReviews.openLabel}
-        ariaLabel={dict.aboutPage.testimonials.controlsLabel}
-        previousLabel={dict.aboutPage.testimonials.previous}
-        nextLabel={dict.aboutPage.testimonials.next}
-        ctaLabel={dict.aboutPage.testimonials.cta}
-        contactPath={contactPath}
-        placeholderLabel={dict.home.imageFallback}
-        starsLabel={dict.aboutPage.testimonials.ratingLabel}
-        items={testimonialItems}
-        quoteProjectType={defaultProjectType}
-        quoteCampaign="about"
-      />
-
       <FinalCTA
         title={dict.aboutPage.finalCta.title}
         subtitle={dict.aboutPage.finalCta.subtitle}
@@ -195,7 +165,7 @@ export default function AboutExperience({ dict, lang, contactPath }: Props) {
         socialTitle={dict.aboutPage.finalCta.socialTitle}
         contactPath={contactPath}
         phoneHref={siteConfig.phoneHref}
-        socials={socialItems}
+        socials={socials}
         quickLinks={quickLinks}
         quoteProjectType={defaultProjectType}
         quoteCampaign="about"

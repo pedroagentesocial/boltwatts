@@ -9,7 +9,6 @@ export const en = {
       projects: "Projects",
       financing: "Financing",
       maintenance: "Maintenance Plans",
-      reviews: "Reviews",
       about: "About",
       contact: "Contact"
     },
@@ -61,12 +60,6 @@ export const en = {
       title: "BoltWatts",
       message: "Redirecting… If you are not redirected, go to"
     },
-    googleReviews: {
-      badgeLabel: "Google Reviews",
-      microcopy: "See what clients share on Google",
-      linkLabel: "link",
-      openLabel: "Open Google Reviews"
-    }
   },
   home: {
     title: "One team. Multiple divisions. Built for residential, commercial, and industrial work.",
@@ -244,8 +237,8 @@ export const en = {
       ]
     },
     projectsPreview: {
-      title: "Featured projects",
-      subtitle: "Visual snapshots of goals and outcomes across key divisions.",
+      title: "Example projects",
+      subtitle: "Illustrative examples of the work each division handles, not completed projects.",
       linkLabel: "View all projects",
       cards: [
         {
@@ -265,47 +258,6 @@ export const en = {
           division: "industrial",
           goal: "Plan upgrades with safe sequencing and access.",
           linkLabel: "View project"
-        }
-      ]
-    },
-    testimonials: {
-      title: "What clients value most",
-      subtitle: "Verified-style feedback from homeowners and operators who routed projects through BoltWatts teams.",
-      controlsLabel: "Testimonial navigation",
-      previous: "Previous testimonial",
-      next: "Next testimonial",
-      ratingLabel: "Placeholder rating",
-      cta: "Request a Quote",
-      items: [
-        {
-          quote: "Our home remodel stayed on schedule because updates were clear, weekly, and easy to approve.",
-          name: "Mia Thompson",
-          projectType: "Residential"
-        },
-        {
-          quote: "BoltWatts routed us to the right commercial crew on day one, and we avoided costly scope confusion.",
-          name: "Daniel Brooks",
-          projectType: "Commercial"
-        },
-        {
-          quote: "They coordinated every shutdown window with our site team and delivered exactly what was promised.",
-          name: "Sofia Ramirez",
-          projectType: "Industrial"
-        },
-        {
-          quote: "The quote process felt transparent from start to finish, and the final result matched the visual plan.",
-          name: "Ethan Walker",
-          projectType: "Residential"
-        },
-        {
-          quote: "Their communication with our property manager and tenants was professional and consistent.",
-          name: "Hannah Lee",
-          projectType: "Commercial"
-        },
-        {
-          quote: "Safety, sequencing, and documentation were handled better than any contractor we have used before.",
-          name: "Marcus Patel",
-          projectType: "Industrial"
         }
       ]
     },
@@ -333,7 +285,7 @@ export const en = {
   servicesPage: {
     title: "Services built to route you to the right team—fast.",
     subtitle:
-      "Use a single catalog to compare scope, review placeholders, and route your request with clear coordination across divisions.",
+      "Use a single catalog to compare scope, review options, and route your request with clear coordination across divisions.",
     hero: {
       kicker: "Services Catalog",
       title: "Services built to route you to the right team—fast.",
@@ -414,7 +366,7 @@ export const en = {
           faqs: [
             { q: "Do additions require phased access?", a: "Access plans are documented in the schedule." },
             { q: "How are constraints handled?", a: "Constraints are captured and reviewed before mobilization." },
-            { q: "Can updates be shared weekly?", a: "Yes, cadence can be set as a placeholder workflow." }
+            { q: "Can updates be shared weekly?", a: "Yes, the update cadence can be set with you." }
           ]
         }
       },
@@ -428,7 +380,7 @@ export const en = {
           commonDeliverables: ["Maintenance checklist", "Visit reports", "Priority ticket flow"],
           faqs: [
             { q: "Can plans cover multiple sites?", a: "Coverage can be grouped as needed." },
-            { q: "How are visits tracked?", a: "Visits use checklist-based placeholders." },
+            { q: "How are visits tracked?", a: "Each visit follows a checklist." },
             { q: "Can scope be revised quarterly?", a: "Yes, revisions can be planned by cycle." }
           ]
         }
@@ -458,22 +410,20 @@ export const en = {
           commonDeliverables: ["Scope summary", "Operational plan", "Final walkthrough notes"],
           faqs: [
             { q: "Can teams remain on-site?", a: "Phasing plans can accommodate active operations." },
-            { q: "How are decisions documented?", a: "Decisions are tracked in placeholder logs." },
+            { q: "How are decisions documented?", a: "Decisions are tracked in a coordination log." },
             { q: "Can design packages be updated midstream?", a: "Updates can be managed with controlled scope changes." }
           ]
         }
       },
       "project-management": {
         title: "Project management",
-        description: "Planning-first oversight routed to an external delivery destination placeholder.",
+        description: "Planning-first oversight from kickoff to handoff.",
         details: {
           title: "Project management details",
           whatItCovers: ["Cross-trade coordination", "Risk tracking", "Timeline governance"],
           typicalScope: ["Kickoff alignment", "Weekly controls", "Delivery handoff tracking"],
           commonDeliverables: ["Status dashboards", "Schedule updates", "Stakeholder summaries"],
           faqs: [
-            { q: "Is this routed externally?", a: "Yes, this service uses a configured external destination." },
-            { q: "Are UTM tags applied?", a: "Yes, routing includes placeholder UTM parameters." },
             { q: "Can this support multi-site portfolios?", a: "Portfolio-style coordination can be configured." }
           ]
         }
@@ -489,7 +439,7 @@ export const en = {
           faqs: [
             { q: "Can upgrades be staged by area?", a: "Staging can be structured during planning." },
             { q: "How are operations protected?", a: "Sequencing prioritizes operational continuity." },
-            { q: "Can compliance notes be included?", a: "Yes, placeholder compliance notes can be attached." }
+            { q: "Can compliance notes be included?", a: "Yes, compliance notes can be attached." }
           ]
         }
       },
@@ -550,7 +500,7 @@ export const en = {
         {
           title: "Scope Intake",
           summary: "We capture intent, constraints, and routing priorities.",
-          details: "Your request is translated into scope placeholders and assigned to the best-fit division."
+          details: "Your request is translated into a clear scope and assigned to the best-fit division."
         },
         {
           title: "Route & Align",
@@ -575,32 +525,6 @@ export const en = {
         "Accessible status communication cadence",
         "Division-specific coordination and handoff",
         "Consistent closeout and follow-up flow"
-      ]
-    },
-    testimonials: {
-      title: "Clients use BoltWatts for projects that need clear scope and coordination.",
-      subtitle: "Placeholder service experiences focused on communication and routing clarity.",
-      controlsLabel: "Service testimonials navigation",
-      previous: "Previous testimonial",
-      next: "Next testimonial",
-      ratingLabel: "Placeholder rating",
-      cta: "Request a Quote",
-      items: [
-        {
-          quote: "The services catalog made it easy to choose the right team and keep scope aligned.",
-          name: "Client Name",
-          projectType: "Residential"
-        },
-        {
-          quote: "Routing and updates were consistent, so our internal stakeholders always knew next steps.",
-          name: "Client Name",
-          projectType: "Commercial"
-        },
-        {
-          quote: "The process stayed organized through constraints and sequencing windows.",
-          name: "Client Name",
-          projectType: "Industrial"
-        }
       ]
     },
     finalCta: {
@@ -628,7 +552,7 @@ export const en = {
     },
     capabilityCatalog: {
       title: "Industrial capabilities",
-      subtitle: "Search and review capability placeholders before routing your request.",
+      subtitle: "Search and review capabilities before routing your request.",
       searchLabel: "Find a capability",
       searchPlaceholder: "Find an industrial capability…",
       sortLabel: "Sort",
@@ -659,7 +583,7 @@ export const en = {
       content: {
         "facility-upgrades": {
           title: "Facility upgrades",
-          description: "Targeted modernization placeholders for active industrial environments.",
+          description: "Targeted modernization for active industrial environments.",
           details: {
             title: "Facility upgrades details",
             whatItCovers: ["Upgrade planning", "Area-based sequencing", "Coordination checkpoints"],
@@ -674,14 +598,13 @@ export const en = {
         },
         "structural-modifications": {
           title: "Structural modifications",
-          description: "Placeholder structural adaptation scopes aligned with site constraints.",
+          description: "Structural adaptation scopes aligned with site constraints.",
           details: {
             title: "Structural modifications details",
             whatItCovers: ["Modification planning", "Access/staging coordination", "Sequenced implementation"],
             typicalScope: ["Site review", "Option alignment", "Field execution controls"],
             commonDeliverables: ["Scope matrix", "Staging plan", "Handoff notes"],
             faqs: [
-              { q: "Are these details project-specific?", a: "Yes, this is a generic placeholder structure." },
               { q: "Can sequencing adapt to operating windows?", a: "Yes, sequencing can be planned by window." },
               { q: "Is stakeholder coordination included?", a: "Yes, coordination checkpoints are part of delivery." }
             ]
@@ -689,7 +612,7 @@ export const en = {
         },
         "equipment-foundations": {
           title: "Equipment pads & foundations",
-          description: "Foundation placeholders coordinated with equipment and access planning.",
+          description: "Foundation work coordinated with equipment and access planning.",
           details: {
             title: "Equipment pads & foundations details",
             whatItCovers: ["Pad/foundation planning", "Access sequencing", "Cross-trade coordination"],
@@ -704,7 +627,7 @@ export const en = {
         },
         "industrial-retrofits": {
           title: "Industrial retrofits",
-          description: "Retrofit placeholders focused on safety-first sequencing and change control.",
+          description: "Retrofit work focused on safety-first sequencing and change control.",
           details: {
             title: "Industrial retrofits details",
             whatItCovers: ["Retrofit strategy", "Area coordination", "Execution checkpoints"],
@@ -712,14 +635,13 @@ export const en = {
             commonDeliverables: ["Retrofit plan", "Checkpoint log", "Closeout notes"],
             faqs: [
               { q: "Can options be compared before execution?", a: "Yes, option comparisons are included." },
-              { q: "Is this tied to specific standards?", a: "No, this page uses generic placeholder language." },
               { q: "Can retrofits be staged for operations?", a: "Yes, staging can align to operations windows." }
             ]
           }
         },
         "site-repairs": {
           title: "Site repairs",
-          description: "Repair placeholders designed for clear scope and coordinated access.",
+          description: "Repairs designed for clear scope and coordinated access.",
           details: {
             title: "Site repairs details",
             whatItCovers: ["Repair intake", "Priority sequencing", "Coordination checkpoints"],
@@ -734,16 +656,14 @@ export const en = {
         },
         "industrial-coordination": {
           title: "Coordination & project management",
-          description: "Coordination placeholders routed through a configured external destination.",
+          description: "Schedule, team and scope coordination for industrial work.",
           details: {
             title: "Coordination & project management details",
             whatItCovers: ["Stakeholder alignment", "Schedule controls", "Cross-team coordination"],
             typicalScope: ["Scope intake", "Planning cadence", "Delivery alignment"],
             commonDeliverables: ["Status summaries", "Coordination tracker", "Handoff package"],
             faqs: [
-              { q: "Does this route externally?", a: "Yes, this capability uses an external placeholder destination." },
-              { q: "Are UTM parameters included?", a: "Yes, routing includes source, campaign, and content UTM tags." },
-              { q: "Can this support multi-workstream requests?", a: "Yes, multi-workstream coordination is supported as placeholder logic." }
+              { q: "Can this support multi-workstream requests?", a: "Yes, multi-workstream coordination is supported." }
             ]
           }
         }
@@ -762,7 +682,7 @@ export const en = {
         },
         {
           title: "02 Scope & options",
-          summary: "We define scope placeholders and compare delivery options before action.",
+          summary: "We define the scope and compare delivery options before action.",
           details: "Change options and tradeoffs are aligned before work starts."
         },
         {
@@ -787,13 +707,13 @@ export const en = {
     },
     industries: {
       title: "Industries served",
-      subtitle: "The list below is illustrative and editable for your final operating focus.",
+      subtitle: "Examples of the kinds of sites this division is meant for.",
       examplesLabel: "Examples",
       items: ["Manufacturing", "Warehousing", "Office facilities", "Logistics hubs", "Public facilities", "Mixed-use campuses"]
     },
     projects: {
       title: "Industrial projects preview",
-      subtitle: "Placeholder project goals aligned with coordination-first delivery.",
+      subtitle: "Illustrative examples, not completed projects.",
       linkLabel: "View all projects",
       cards: [
         {
@@ -822,32 +742,6 @@ export const en = {
         }
       ]
     },
-    testimonials: {
-      title: "Industrial teams choose BoltWatts for clear coordination across complex site constraints.",
-      subtitle: "Placeholder testimonials focused on planning visibility and reliable communication.",
-      controlsLabel: "Industrial testimonials navigation",
-      previous: "Previous testimonial",
-      next: "Next testimonial",
-      ratingLabel: "Placeholder rating",
-      cta: "Talk to the Industrial Team",
-      items: [
-        {
-          quote: "Coordination checkpoints helped our team stay aligned across changing access windows.",
-          name: "Client Name",
-          projectType: "Industrial"
-        },
-        {
-          quote: "Scope options were reviewed clearly before action, which reduced decision friction.",
-          name: "Client Name",
-          projectType: "Industrial"
-        },
-        {
-          quote: "The handoff package made next steps easy for operations and maintenance teams.",
-          name: "Client Name",
-          projectType: "Industrial"
-        }
-      ]
-    },
     finalCta: {
       title: "Need the Industrial team to review your request?",
       subtitle: "Share scope and constraints, then route your request to the right industrial specialists.",
@@ -867,7 +761,7 @@ export const en = {
         "BoltWatts is structured as a general construction hub that routes each request to the best-fit division while keeping communication and scope aligned.",
       primaryCta: "Request a Quote",
       secondaryCta: "Meet our approach",
-      imageAlt: "About BoltWatts hero placeholder"
+      imageAlt: "About BoltWatts"
     },
     whoWeAre: {
       title: "Who we are",
@@ -917,20 +811,6 @@ export const en = {
         }
       }
     },
-    team: {
-      title: "Team",
-      subtitle: "Placeholder team roles show how work is coordinated across planning and field execution.",
-      imageAlt: "Team placeholder image",
-      memberName: "Team Member",
-      roles: {
-        "project-manager": "Project Manager",
-        "site-coordinator": "Site Coordinator",
-        "construction-lead": "Construction Lead",
-        "operations-support": "Operations Support",
-        "client-coordinator": "Client Coordinator",
-        "field-supervisor": "Field Supervisor"
-      }
-    },
     howWeWork: {
       title: "How we work",
       subtitle: "A practical four-step flow that keeps scope and communication aligned.",
@@ -944,7 +824,7 @@ export const en = {
         },
         {
           title: "Estimate",
-          summary: "We review scope placeholders and define option paths.",
+          summary: "We review the scope and define option paths.",
           details: "Estimate-phase discussion focuses on scope clarity and choice points before commitment."
         },
         {
@@ -999,32 +879,6 @@ export const en = {
         ]
       }
     },
-    testimonials: {
-      title: "Clients value BoltWatts for communication, scope clarity, and dependable coordination.",
-      subtitle: "Placeholder testimonials focused on practical collaboration and clear routing.",
-      controlsLabel: "About testimonials navigation",
-      previous: "Previous testimonial",
-      next: "Next testimonial",
-      ratingLabel: "Placeholder rating",
-      cta: "Request a Quote",
-      items: [
-        {
-          quote: "The team kept scope decisions clear and communicated every checkpoint in advance.",
-          name: "Client Name",
-          projectType: "Residential"
-        },
-        {
-          quote: "Coordination across teams made it easy to track progress and adjust quickly.",
-          name: "Client Name",
-          projectType: "Commercial"
-        },
-        {
-          quote: "Routing to the right division happened quickly and the handoff stayed organized.",
-          name: "Client Name",
-          projectType: "Industrial"
-        }
-      ]
-    },
     finalCta: {
       title: "Ready to route your project to the right team?",
       subtitle: "Share your scope and BoltWatts routes your request with clear next steps.",
@@ -1035,12 +889,12 @@ export const en = {
     }
   },
   projectsPage: {
-    title: "Projects that show how we build—across residential, commercial, and industrial.",
-    subtitle: "Explore visual project placeholders built around clear scope and coordinated delivery.",
+    title: "Example projects across residential, commercial, and industrial.",
+    subtitle: "Illustrative examples of residential, commercial, and industrial work. They are not completed projects.",
     hero: {
       kicker: "Project Portfolio",
-      title: "Projects that show how we build—across residential, commercial, and industrial.",
-      subtitle: "Browse projects by division and tags, then route similar scopes to the right team.",
+      title: "Example projects across residential, commercial, and industrial.",
+      subtitle: "Illustrative examples, not completed projects. Browse by division and tags, then route a similar scope to the right team.",
       primaryCta: "Request a Quote",
       secondaryCta: "Browse projects",
       searchLabel: "Project Finder",
@@ -1048,8 +902,8 @@ export const en = {
       searchAction: "Apply to Grid"
     },
     featured: {
-      title: "Featured work",
-      subtitle: "A quick visual pass through selected project placeholders.",
+      title: "Featured examples",
+      subtitle: "A quick visual pass through selected examples.",
       previous: "Previous projects",
       next: "Next projects"
     },
@@ -1130,93 +984,67 @@ export const en = {
       scope: "Scope",
       approach: "Approach",
       challenges: "Challenges",
-      outcome: "Outcome",
+      outcome: "Expected outcome",
       servicesUsed: "Services used",
       cta: "Request a Quote"
     },
     caseStudies: {
       "residential-layout-refresh": {
-        overview: "Placeholder case study focused on updating interior layout flow with clear sequencing and coordination.",
+        overview: "Illustrative example, not a completed project: case focused on updating interior layout flow with clear sequencing and coordination.",
         scope: ["Interior alignment planning", "Finish coordination checkpoints", "Room-by-room execution plan"],
         approach: ["Confirm scope priorities", "Sequence work by occupancy needs", "Validate handoff expectations"],
         challenges: "Balancing active-home use with phased project access.",
         outcome: "Scope was delivered with documented transitions and a coordinated closeout."
       },
       "home-expansion-phasing": {
-        overview: "Placeholder case study for phased expansion planning and coordinated handoff requirements.",
+        overview: "Illustrative example, not a completed project: case for phased expansion planning and coordinated handoff requirements.",
         scope: ["Expansion option review", "Staging and access mapping", "Trade sequencing outline"],
         approach: ["Map decision checkpoints", "Align finish dependencies", "Track change options before action"],
         challenges: "Maintaining continuity between existing and expanded areas.",
         outcome: "Phased plan and handoff notes supported a predictable delivery path."
       },
       "tenant-space-alignment": {
-        overview: "Placeholder case study for commercial tenant updates aligned with active operations.",
+        overview: "Illustrative example, not a completed project: case for commercial tenant updates aligned with active operations.",
         scope: ["Tenant update planning", "Schedule coordination windows", "Cross-trade dependencies"],
         approach: ["Align with operations schedule", "Confirm scope boundaries", "Sequence by occupancy needs"],
         challenges: "Coordinating work windows without disrupting daily activity.",
         outcome: "Project moved through staged milestones with clear communication points."
       },
       "office-modernization-wave": {
-        overview: "Placeholder case study for office refresh work requiring staged coordination and closeout clarity.",
+        overview: "Illustrative example, not a completed project: case for office refresh work requiring staged coordination and closeout clarity.",
         scope: ["Modernization scopes", "Occupancy-aware sequencing", "Finish and handoff checklist"],
         approach: ["Review phase options", "Coordinate work zones", "Document updates by milestone"],
         challenges: "Managing parallel scopes in active workplace zones.",
         outcome: "Teams completed staged scopes with documented closeout guidance."
       },
       "portfolio-coordination-cycle": {
-        overview: "Placeholder case study for portfolio-level coordination across multiple project tracks.",
+        overview: "Illustrative example, not a completed project: case for portfolio-level coordination across multiple project tracks.",
         scope: ["Multi-site intake", "Shared coordination cadence", "Cross-track status alignment"],
         approach: ["Standardize update rhythm", "Review dependency risks", "Route decisions to responsible teams"],
         challenges: "Keeping stakeholders aligned across concurrent scopes.",
         outcome: "A unified coordination flow improved visibility and routing consistency."
       },
       "facility-access-upgrade": {
-        overview: "Placeholder industrial case study for facility upgrades in constrained access conditions.",
+        overview: "Illustrative example, not a completed project: industrial case for facility upgrades in constrained access conditions.",
         scope: ["Access and staging planning", "Upgrade sequencing", "Coordination checkpoints"],
         approach: ["Map operational constraints", "Sequence by critical access zones", "Track readiness milestones"],
         challenges: "Sequencing work around changing access windows.",
         outcome: "Upgrade phases advanced with clear checkpoints and handoff continuity."
       },
       "safety-retrofit-sequence": {
-        overview: "Placeholder industrial case study for retrofit work coordinated through staged safety-first execution.",
+        overview: "Illustrative example, not a completed project: industrial case for retrofit work coordinated through staged safety-first execution.",
         scope: ["Retrofit scope planning", "Priority-area sequencing", "Closeout readiness notes"],
         approach: ["Review options by stage", "Coordinate changes before action", "Document handoff details"],
         challenges: "Maintaining alignment as scope options evolved during execution.",
         outcome: "Retrofit delivery stayed coordinated with clear documentation at handoff."
       },
       "shutdown-readiness-plan": {
-        overview: "Placeholder industrial case study centered on shutdown preparation and coordinated scope routing.",
+        overview: "Illustrative example, not a completed project: industrial case centered on shutdown preparation and coordinated scope routing.",
         scope: ["Shutdown prep checkpoints", "Scope dependency mapping", "Recovery handoff structure"],
         approach: ["Define route owners", "Sequence pre-shutdown tasks", "Align stakeholder communication"],
         challenges: "Balancing readiness work with active operational constraints.",
         outcome: "The readiness plan clarified routing decisions and next-step execution."
       }
-    },
-    testimonials: {
-      title: "Teams use BoltWatts for project coordination that keeps scope clear from kickoff to handoff.",
-      subtitle: "Placeholder testimonials focused on project visibility, sequencing, and communication.",
-      controlsLabel: "Projects testimonials navigation",
-      previous: "Previous testimonial",
-      next: "Next testimonial",
-      ratingLabel: "Placeholder rating",
-      cta: "Request a Quote",
-      items: [
-        {
-          quote: "We always knew which scope was active and what came next at each checkpoint.",
-          name: "Client Name",
-          projectType: "Residential"
-        },
-        {
-          quote: "Project updates stayed organized, so internal teams could make decisions quickly.",
-          name: "Client Name",
-          projectType: "Commercial"
-        },
-        {
-          quote: "Coordination windows and handoff notes helped our operations team stay aligned.",
-          name: "Client Name",
-          projectType: "Industrial"
-        }
-      ]
     },
     finalCta: {
       title: "Ready to route a similar project scope?",
@@ -1238,13 +1066,6 @@ export const en = {
       "Tell us about your home and comfort goals.",
       "Review available options and complete the application.",
       "Confirm approval status and schedule service."
-    ],
-    promotionsTitle: "Promotions",
-    promotionsSubtitle: "Placeholder offers that can be updated by the admin.",
-    promotions: [
-      "Seasonal system upgrade offer (placeholder)",
-      "Bundle savings for maintenance plans (placeholder)",
-      "Limited‑time installation bonus (placeholder)"
     ],
     ctaTitle: "Ready to talk?",
     ctaText: "We can walk you through the options and next steps.",
@@ -1320,7 +1141,7 @@ export const en = {
       primaryCta: "Request a Quote",
       secondaryCta: "Call Now",
       reassurance: "No pressure—share as much as you know.",
-      imageAlt: "Contact hero placeholder"
+      imageAlt: "Contact BoltWatts"
     },
     options: {
       title: "Contact options",
@@ -1349,7 +1170,7 @@ export const en = {
       honeypotLabel: "Company",
       legal: {
         smsConsentText:
-          "By submitting this form, I agree to receive SMS messages from BoltWatts regarding my accident assistance request, case updates, and appointment coordination. Message frequency may vary. Message and data rates may apply. Reply STOP to opt out.",
+          "By submitting this form, I agree to receive SMS messages from BoltWatts regarding my quote request, project updates, and appointment scheduling. Message frequency may vary. Message and data rates may apply. Reply STOP to opt out.",
         linksPrefix: "I also agree to the",
         privacyLabel: "Privacy Policy",
         andLabel: "and",
@@ -1392,7 +1213,6 @@ export const en = {
         industrial: "Industrial"
       },
       timeframeOptions: ["As soon as possible", "Next 1–2 months", "Next quarter", "Planning phase"],
-      budgetRanges: ["Not specified", "Under range placeholder", "Mid range placeholder", "Upper range placeholder"],
       validation: {
         requiredField: "This field is required.",
         invalidEmail: "Enter a valid email address.",
@@ -1417,8 +1237,8 @@ export const en = {
     },
     serviceArea: {
       title: "Service area: Utah",
-      subtitle: "Service area details are represented here as editable placeholder content.",
-      imageAlt: "Service area placeholder map"
+      subtitle: "Tell us your project address or ZIP code and we will confirm whether we can help.",
+      imageAlt: "Service area in Utah"
     },
     faq: {
       title: "Contact FAQ",
@@ -1450,11 +1270,6 @@ export const en = {
           id: "faq-plans",
           q: "Can you work with existing plans?",
           a: "Yes, existing plans can be referenced as part of scope review and routing."
-        },
-        {
-          id: "faq-files",
-          q: "Can I attach files?",
-          a: "Yes, this form accepts files in the browser as a client-side placeholder flow."
         }
       ]
     },
@@ -1468,8 +1283,8 @@ export const en = {
     }
   },
   legalPages: {
-    templateNotice: "Template notice: Replace placeholders and review with counsel.",
-    templateOnly: "Template only / Not legal advice.",
+    templateNotice: "Draft: this document is pending legal review.",
+    templateOnly: "This is not legal advice.",
     effectiveLabel: "Effective date",
     updatedLabel: "Last updated",
     tableOfContents: "Table of contents",
@@ -1485,17 +1300,17 @@ export const en = {
       jurisdiction: "Jurisdiction"
     },
     privacy: {
-      title: "Privacy Policy Template | Placeholder",
-      description: "Template privacy policy content for review and customization.",
+      title: "Privacy Policy (draft)",
+      description: "Draft of how BoltWatts may handle information from this website, pending legal review.",
       heading: "Privacy Policy",
       intro:
-        "This template explains, in general terms, how information may be handled when people use this website and request services. Replace this content with your final legal policy after professional review.",
+        "This draft explains, in general terms, how information may be handled when people use this website and request services. The final version will be published after legal review.",
       sections: [
         {
           id: "introduction",
           title: "Introduction and scope",
           paragraphs: [
-            "This policy is provided as a template and is not legal advice.",
+            "This policy is a draft and is not legal advice.",
             "It applies to website interactions, quote requests, and general communications connected to this website."
           ]
         },
@@ -1580,29 +1395,29 @@ export const en = {
           id: "changes-to-policy",
           title: "Changes to this policy",
           paragraphs: [
-            "This template may be revised as website practices evolve.",
+            "This draft may be revised as website practices evolve.",
             "Updates should include a refreshed last-updated date."
           ]
         },
         {
           id: "contact",
           title: "Contact us",
-          paragraphs: ["For policy questions, use the placeholder contact details below until final legal details are approved."]
+          paragraphs: ["Contact details will be added here when the final version is approved."]
         }
       ]
     },
     terms: {
-      title: "Terms and Conditions Template | Placeholder",
-      description: "Template terms and conditions content for review and customization.",
+      title: "Terms and Conditions (draft)",
+      description: "Draft terms for using the BoltWatts website and requesting services, pending legal review.",
       heading: "Terms and Conditions",
       intro:
-        "These terms are a template for website and service interactions and must be reviewed by a qualified professional before production use.",
+        "These terms are a draft for website and service interactions, pending legal review.",
       sections: [
         {
           id: "introduction",
           title: "Introduction and acceptance",
           paragraphs: [
-            "By using this website, users acknowledge these template terms as a draft framework.",
+            "By using this website, users acknowledge that these terms are a draft.",
             "Final enforceable terms require customization and legal review."
           ]
         },
@@ -1635,7 +1450,7 @@ export const en = {
           title: "Payments",
           paragraphs: [
             "Payment terms, timing, and applicable methods should be defined in final service documents.",
-            "This template does not define fixed fees or billing structures."
+            "This draft does not define fixed fees or billing structures."
           ]
         },
         {
@@ -1643,7 +1458,7 @@ export const en = {
           title: "Warranties disclaimer",
           paragraphs: [
             "Website content is provided on a general informational basis.",
-            "No specific performance, availability, or outcome warranty is stated in this template."
+            "No specific performance, availability, or outcome warranty is stated in this draft."
           ]
         },
         {
@@ -1651,7 +1466,7 @@ export const en = {
           title: "Limitation of liability",
           paragraphs: [
             "To the extent permitted by applicable law, liability should be limited in final terms customized for your operations.",
-            "This template does not set final liability caps."
+            "This draft does not set final liability caps."
           ]
         },
         {
@@ -1698,42 +1513,19 @@ export const en = {
           id: "changes-to-terms",
           title: "Changes to terms",
           paragraphs: [
-            "Terms may be revised over time, with the last-updated date indicating the latest template revision."
+            "Terms may be revised over time, with the last-updated date indicating the latest revision."
           ]
         },
         {
           id: "contact",
           title: "Contact information",
           paragraphs: [
-            "For terms-related questions, use the placeholder contact information until final legal details are approved."
+            "Contact details will be added here when the final version is approved."
           ]
         }
       ]
     }
   },
-  reviewsPage: {
-    title: "Customer reviews",
-    subtitle: "Real experiences that highlight what matters most.",
-    highlightsTitle: "What customers value",
-    highlights: [
-      "Clear communication and honest recommendations",
-      "On‑time arrivals and respectful technicians",
-      "Comfort improvements that last"
-    ],
-    cardsTitle: "Recent reviews",
-    cards: [
-      { name: "Taylor M.", text: "Quick response, thorough explanation, and smooth repair." },
-      { name: "Jordan R.", text: "Install team was professional and kept everything tidy." },
-      { name: "Casey L.", text: "Maintenance visit caught an issue early and saved us stress." },
-      { name: "Morgan S.", text: "Friendly team and clear next steps the whole way." },
-      { name: "Riley A.", text: "Great experience from scheduling to follow‑up." },
-      { name: "Avery P.", text: "Reliable service with no surprises." }
-    ],
-    ctaTitle: "Ready to schedule?",
-    ctaText: "We are here to help with repairs, installs, and maintenance.",
-    ctaPrimary: "Schedule Service",
-    ctaSecondary: "Call Now"
-  }
 } as const;
 
 export type EnDict = typeof en;

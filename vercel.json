@@ -9,6 +9,31 @@
       "source": "/videos/hero2.mov",
       "destination": "/videos/hero2.mp4",
       "permanent": false
+    },
+    {
+      "source": "/en/reviews",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/en/reviews/",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/es/resenas",
+      "destination": "/es/",
+      "permanent": true
+    },
+    {
+      "source": "/es/resenas/",
+      "destination": "/es/",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap-index.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
     }
   ]
 }

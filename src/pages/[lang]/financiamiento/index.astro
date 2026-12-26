@@ -32,7 +32,7 @@ const servicesPath = buildPath(lang, "services");
     <p class="mt-3 text-bw-gray max-w-prose">{dict.financingPage.introText}</p>
   </section>
 
-  <section class="mt-10 grid gap-6 lg:grid-cols-2">
+  <section class="mt-10">
     <div class="rounded-2xl border border-bw-lightgray bg-white p-8 shadow-sm">
       <h2 class="text-xl font-semibold text-bw-navy">{dict.financingPage.stepsTitle}</h2>
       <ol class="mt-4 list-decimal pl-5 text-bw-gray space-y-2">
@@ -41,17 +41,6 @@ const servicesPath = buildPath(lang, "services");
         ))}
       </ol>
       <p class="mt-4 text-xs text-bw-gray">{dict.financingPage.compliance}</p>
-    </div>
-    <div class="rounded-2xl border border-bw-lightgray bg-bw-lightblue/40 p-8">
-      <h2 class="text-xl font-semibold text-bw-navy">{dict.financingPage.promotionsTitle}</h2>
-      <p class="mt-2 text-sm text-bw-gray">{dict.financingPage.promotionsSubtitle}</p>
-      <div class="mt-4 grid gap-3">
-        {dict.financingPage.promotions.map((promo) => (
-          <div class="rounded-lg border border-bw-lightgray bg-white p-4 text-sm text-bw-gray">
-            {promo}
-          </div>
-        ))}
-      </div>
     </div>
   </section>
 

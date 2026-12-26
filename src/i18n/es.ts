@@ -9,7 +9,6 @@ export const es = {
       projects: "Proyectos",
       financing: "Financiamiento",
       maintenance: "Planes de mantenimiento",
-      reviews: "Reseñas",
       about: "Nosotros",
       contact: "Contacto"
     },
@@ -61,12 +60,6 @@ export const es = {
       title: "BoltWatts",
       message: "Redirigiendo… Si no eres redirigido, ve a"
     },
-    googleReviews: {
-      badgeLabel: "Reseñas de Google",
-      microcopy: "Mira lo que comparten los clientes en Google",
-      linkLabel: "enlace",
-      openLabel: "Abrir reseñas de Google"
-    }
   },
   home: {
     title: "Un solo equipo. Múltiples divisiones. Trabajo residencial, comercial e industrial.",
@@ -244,8 +237,8 @@ export const es = {
       ]
     },
     projectsPreview: {
-      title: "Proyectos destacados",
-      subtitle: "Vistas visuales de metas y resultados en divisiones clave.",
+      title: "Proyectos de ejemplo",
+      subtitle: "Ejemplos ilustrativos del trabajo de cada división, no son proyectos terminados.",
       linkLabel: "Ver todos los proyectos",
       cards: [
         {
@@ -265,47 +258,6 @@ export const es = {
           division: "industrial",
           goal: "Planificar upgrades con accesos seguros.",
           linkLabel: "Ver proyecto"
-        }
-      ]
-    },
-    testimonials: {
-      title: "Lo que más valoran nuestros clientes",
-      subtitle: "Opiniones estilo verificadas de propietarios y operadores que enrutaron su proyecto con BoltWatts.",
-      controlsLabel: "Navegación de testimonios",
-      previous: "Testimonio anterior",
-      next: "Siguiente testimonio",
-      ratingLabel: "Calificación de ejemplo",
-      cta: "Solicitar cotización",
-      items: [
-        {
-          quote: "Nuestra remodelación residencial se mantuvo en tiempo porque los avances fueron claros y fáciles de aprobar.",
-          name: "Mia Thompson",
-          projectType: "Residencial"
-        },
-        {
-          quote: "BoltWatts nos enrutó al equipo comercial correcto desde el primer día y evitamos confusiones de alcance.",
-          name: "Daniel Brooks",
-          projectType: "Comercial"
-        },
-        {
-          quote: "Coordinaron cada ventana de parada con nuestro equipo de planta y entregaron exactamente lo prometido.",
-          name: "Sofia Ramirez",
-          projectType: "Industrial"
-        },
-        {
-          quote: "El proceso de cotización fue transparente de inicio a fin y el resultado final coincidió con el plan visual.",
-          name: "Ethan Walker",
-          projectType: "Residencial"
-        },
-        {
-          quote: "La comunicación con administración y arrendatarios fue profesional y constante durante todo el proyecto.",
-          name: "Hannah Lee",
-          projectType: "Comercial"
-        },
-        {
-          quote: "Seguridad, secuencia y documentación se gestionaron mejor que con cualquier contratista anterior.",
-          name: "Marcus Patel",
-          projectType: "Industrial"
         }
       ]
     },
@@ -333,7 +285,7 @@ export const es = {
   servicesPage: {
     title: "Servicios diseñados para llevarte al equipo correcto—rápido.",
     subtitle:
-      "Usa un solo catálogo para comparar alcances, revisar información de ejemplo y enrutar tu solicitud con coordinación clara.",
+      "Usa un solo catálogo para comparar alcances, revisar opciones y enrutar tu solicitud con coordinación clara.",
     hero: {
       kicker: "Catálogo de Servicios",
       title: "Servicios diseñados para llevarte al equipo correcto—rápido.",
@@ -414,7 +366,7 @@ export const es = {
           faqs: [
             { q: "¿Las ampliaciones requieren acceso por fases?", a: "Los accesos se documentan en el cronograma." },
             { q: "¿Cómo gestionan restricciones?", a: "Las restricciones se capturan antes de movilizar." },
-            { q: "¿Se pueden compartir avances semanales?", a: "Sí, se define la cadencia como flujo placeholder." }
+            { q: "¿Se pueden compartir avances semanales?", a: "Sí, la frecuencia de los avances se define contigo." }
           ]
         }
       },
@@ -458,22 +410,20 @@ export const es = {
           commonDeliverables: ["Resumen de alcance", "Plan operativo", "Notas de recorrido final"],
           faqs: [
             { q: "¿Puede el equipo seguir operando en sitio?", a: "Las fases pueden adaptarse a operación activa." },
-            { q: "¿Cómo documentan decisiones?", a: "Las decisiones se registran en bitácoras placeholder." },
+            { q: "¿Cómo documentan decisiones?", a: "Las decisiones se registran en una bitácora de coordinación." },
             { q: "¿Se puede actualizar diseño en marcha?", a: "Sí, mediante control de cambios de alcance." }
           ]
         }
       },
       "project-management": {
         title: "Gestión de proyectos",
-        description: "Gestión centrada en planificación con destino externo placeholder para entrega.",
+        description: "Gestión centrada en la planificación, desde el inicio hasta la entrega.",
         details: {
           title: "Detalles de gestión de proyectos",
           whatItCovers: ["Coordinación entre oficios", "Seguimiento de riesgos", "Gobernanza de cronograma"],
           typicalScope: ["Alineación inicial", "Controles semanales", "Seguimiento de entrega"],
           commonDeliverables: ["Paneles de estado", "Actualizaciones de calendario", "Resumen para stakeholders"],
           faqs: [
-            { q: "¿Este servicio enruta a destino externo?", a: "Sí, usa un destino externo configurado." },
-            { q: "¿Se agregan parámetros UTM?", a: "Sí, el enrutamiento incluye UTM placeholder." },
             { q: "¿Aplica para portafolios multisede?", a: "Puede configurarse para coordinación por portafolio." }
           ]
         }
@@ -489,7 +439,7 @@ export const es = {
           faqs: [
             { q: "¿Puede ejecutarse por áreas?", a: "Sí, el staging se estructura en planificación." },
             { q: "¿Cómo protegen la operación?", a: "La secuencia prioriza continuidad operativa." },
-            { q: "¿Incluye notas de cumplimiento?", a: "Sí, se pueden adjuntar notas placeholder." }
+            { q: "¿Incluye notas de cumplimiento?", a: "Sí, se pueden adjuntar notas de cumplimiento." }
           ]
         }
       },
@@ -550,7 +500,7 @@ export const es = {
         {
           title: "Ingreso de alcance",
           summary: "Capturamos intención, restricciones y prioridades de enrutamiento.",
-          details: "Tu solicitud se traduce en alcances placeholder y se asigna a la división adecuada."
+          details: "Tu solicitud se traduce en un alcance claro y se asigna a la división adecuada."
         },
         {
           title: "Ruta y alineación",
@@ -575,32 +525,6 @@ export const es = {
         "Cadencia de comunicación accesible",
         "Coordinación especializada por división",
         "Flujo consistente de cierre y seguimiento"
-      ]
-    },
-    testimonials: {
-      title: "Los clientes usan BoltWatts en proyectos que requieren alcance claro y coordinación.",
-      subtitle: "Experiencias placeholder centradas en comunicación y claridad de ruta.",
-      controlsLabel: "Navegación de testimonios de servicios",
-      previous: "Testimonio anterior",
-      next: "Siguiente testimonio",
-      ratingLabel: "Calificación placeholder",
-      cta: "Solicitar cotización",
-      items: [
-        {
-          quote: "El catálogo de servicios facilitó elegir el equipo correcto y mantener el alcance alineado.",
-          name: "Nombre del cliente",
-          projectType: "Residencial"
-        },
-        {
-          quote: "El enrutamiento y los avances fueron consistentes, así que siempre supimos el siguiente paso.",
-          name: "Nombre del cliente",
-          projectType: "Comercial"
-        },
-        {
-          quote: "El proceso se mantuvo ordenado incluso con restricciones y ventanas de secuencia.",
-          name: "Nombre del cliente",
-          projectType: "Industrial"
-        }
       ]
     },
     finalCta: {
@@ -628,7 +552,7 @@ export const es = {
     },
     capabilityCatalog: {
       title: "Capacidades industriales",
-      subtitle: "Busca y revisa capacidades de ejemplo antes de enrutar tu solicitud.",
+      subtitle: "Busca y revisa capacidades antes de enrutar tu solicitud.",
       searchLabel: "Buscar una capacidad",
       searchPlaceholder: "Encuentra una capacidad industrial…",
       sortLabel: "Ordenar",
@@ -659,7 +583,7 @@ export const es = {
       content: {
         "facility-upgrades": {
           title: "Mejoras de instalaciones",
-          description: "Placeholders de modernización para entornos industriales en operación.",
+          description: "Modernización para entornos industriales en operación.",
           details: {
             title: "Detalles de mejoras de instalaciones",
             whatItCovers: ["Planificación de mejoras", "Secuenciación por áreas", "Puntos de coordinación"],
@@ -674,7 +598,7 @@ export const es = {
         },
         "structural-modifications": {
           title: "Modificaciones estructurales",
-          description: "Placeholders de adaptación estructural alineados a restricciones del sitio.",
+          description: "Adaptaciones estructurales alineadas a restricciones del sitio.",
           details: {
             title: "Detalles de modificaciones estructurales",
             whatItCovers: ["Plan de modificaciones", "Coordinación de accesos y staging", "Implementación secuenciada"],
@@ -689,7 +613,7 @@ export const es = {
         },
         "equipment-foundations": {
           title: "Bases y cimentaciones para equipos",
-          description: "Placeholders de cimentación coordinados con equipos y accesos.",
+          description: "Trabajos de cimentación coordinados con equipos y accesos.",
           details: {
             title: "Detalles de bases y cimentaciones para equipos",
             whatItCovers: ["Planificación de bases/cimentación", "Secuencia de accesos", "Coordinación entre oficios"],
@@ -704,7 +628,7 @@ export const es = {
         },
         "industrial-retrofits": {
           title: "Retrofits industriales",
-          description: "Placeholders de retrofit con secuenciación segura y control de cambios.",
+          description: "Retrofits con secuenciación segura y control de cambios.",
           details: {
             title: "Detalles de retrofits industriales",
             whatItCovers: ["Estrategia de retrofit", "Coordinación por zonas", "Checkpoints de ejecución"],
@@ -712,14 +636,13 @@ export const es = {
             commonDeliverables: ["Plan de retrofit", "Bitácora de checkpoints", "Notas de cierre"],
             faqs: [
               { q: "¿Se comparan opciones antes de ejecutar?", a: "Sí, se incluyen comparativas de opciones." },
-              { q: "¿Está vinculado a normas específicas?", a: "No, esta página usa lenguaje placeholder genérico." },
               { q: "¿Puede secuenciarse para operación activa?", a: "Sí, el staging puede alinearse a operación." }
             ]
           }
         },
         "site-repairs": {
           title: "Reparaciones en sitio",
-          description: "Placeholders de reparación con alcance claro y coordinación de accesos.",
+          description: "Reparaciones con alcance claro y coordinación de accesos.",
           details: {
             title: "Detalles de reparaciones en sitio",
             whatItCovers: ["Ingreso de reparación", "Secuenciación por prioridad", "Checkpoints de coordinación"],
@@ -734,16 +657,15 @@ export const es = {
         },
         "industrial-coordination": {
           title: "Coordinación y gestión de proyectos",
-          description: "Placeholders de coordinación enrutados a un destino externo configurado.",
+          description: "Coordinación de cronograma, equipos y alcance para trabajo industrial.",
           details: {
             title: "Detalles de coordinación y gestión de proyectos",
             whatItCovers: ["Alineación de stakeholders", "Control de cronograma", "Coordinación transversal"],
             typicalScope: ["Ingreso de alcance", "Cadencia de planeación", "Alineación de entrega"],
             commonDeliverables: ["Resumen de estado", "Tracker de coordinación", "Paquete de traspaso"],
             faqs: [
-              { q: "¿Este alcance enruta a destino externo?", a: "Sí, usa un destino placeholder externo." },
               { q: "¿Incluye parámetros UTM?", a: "Sí, el enrutamiento agrega source, campaign y content." },
-              { q: "¿Aplica para solicitudes multi-frente?", a: "Sí, soporta coordinación multi-frente como lógica placeholder." }
+              { q: "¿Aplica para solicitudes multi-frente?", a: "Sí, se pueden coordinar varios frentes de trabajo." }
             ]
           }
         }
@@ -762,7 +684,7 @@ export const es = {
         },
         {
           title: "02 Alcance y opciones",
-          summary: "Definimos alcances placeholder y revisamos opciones antes de actuar.",
+          summary: "Definimos el alcance y revisamos opciones antes de actuar.",
           details: "Las opciones de cambio y tradeoffs se alinean antes de iniciar trabajo."
         },
         {
@@ -787,13 +709,13 @@ export const es = {
     },
     industries: {
       title: "Industrias atendidas",
-      subtitle: "La lista siguiente es ilustrativa y editable para tu enfoque operativo final.",
+      subtitle: "Ejemplos de los tipos de sitio para los que está pensada esta división.",
       examplesLabel: "Ejemplos",
       items: ["Manufactura", "Almacenamiento", "Instalaciones de oficina", "Centros logísticos", "Instalaciones públicas", "Campus de uso mixto"]
     },
     projects: {
       title: "Vista previa de proyectos industriales",
-      subtitle: "Metas de proyectos placeholder alineadas con una entrega coordinada.",
+      subtitle: "Ejemplos ilustrativos, no son proyectos terminados.",
       linkLabel: "Ver todos los proyectos",
       cards: [
         {
@@ -822,32 +744,6 @@ export const es = {
         }
       ]
     },
-    testimonials: {
-      title: "Equipos industriales eligen BoltWatts por coordinación clara en sitios complejos.",
-      subtitle: "Testimonios placeholder enfocados en visibilidad de planificación y comunicación confiable.",
-      controlsLabel: "Navegación de testimonios industriales",
-      previous: "Testimonio anterior",
-      next: "Siguiente testimonio",
-      ratingLabel: "Calificación placeholder",
-      cta: "Hablar con el equipo industrial",
-      items: [
-        {
-          quote: "Los checkpoints de coordinación ayudaron a mantener alineado al equipo con ventanas cambiantes de acceso.",
-          name: "Nombre del cliente",
-          projectType: "Industrial"
-        },
-        {
-          quote: "Las opciones de alcance se revisaron con claridad antes de actuar, reduciendo fricción en decisiones.",
-          name: "Nombre del cliente",
-          projectType: "Industrial"
-        },
-        {
-          quote: "El paquete de handoff facilitó próximos pasos para operaciones y mantenimiento.",
-          name: "Nombre del cliente",
-          projectType: "Industrial"
-        }
-      ]
-    },
     finalCta: {
       title: "¿Quieres que el equipo industrial revise tu solicitud?",
       subtitle: "Comparte alcance y restricciones para enrutar tu solicitud al especialista correcto.",
@@ -867,7 +763,7 @@ export const es = {
         "BoltWatts funciona como un hub de construcción general que enruta cada solicitud a la división adecuada mientras mantiene alcance y comunicación alineados.",
       primaryCta: "Solicitar cotización",
       secondaryCta: "Conoce nuestro enfoque",
-      imageAlt: "Placeholder del hero de Sobre BoltWatts"
+      imageAlt: "Sobre BoltWatts"
     },
     whoWeAre: {
       title: "Quiénes somos",
@@ -917,20 +813,6 @@ export const es = {
         }
       }
     },
-    team: {
-      title: "Equipo",
-      subtitle: "Roles placeholder que muestran cómo se coordina el trabajo entre planeación y campo.",
-      imageAlt: "Imagen placeholder de equipo",
-      memberName: "Miembro del equipo",
-      roles: {
-        "project-manager": "Gerente de proyecto",
-        "site-coordinator": "Coordinador de sitio",
-        "construction-lead": "Líder de construcción",
-        "operations-support": "Soporte de operaciones",
-        "client-coordinator": "Coordinador de cliente",
-        "field-supervisor": "Supervisor de campo"
-      }
-    },
     howWeWork: {
       title: "Cómo trabajamos",
       subtitle: "Flujo práctico de cuatro pasos para alinear alcance y comunicación.",
@@ -944,7 +826,7 @@ export const es = {
         },
         {
           title: "Estimación",
-          summary: "Revisamos alcances placeholder y definimos rutas de opciones.",
+          summary: "Revisamos el alcance y definimos rutas de opciones.",
           details: "La etapa de estimación se enfoca en claridad de alcance y decisiones antes de comprometer ejecución."
         },
         {
@@ -999,32 +881,6 @@ export const es = {
         ]
       }
     },
-    testimonials: {
-      title: "Los clientes valoran BoltWatts por comunicación, alcance claro y coordinación consistente.",
-      subtitle: "Testimonios placeholder enfocados en colaboración práctica y enrutamiento claro.",
-      controlsLabel: "Navegación de testimonios de Sobre BoltWatts",
-      previous: "Testimonio anterior",
-      next: "Siguiente testimonio",
-      ratingLabel: "Calificación placeholder",
-      cta: "Solicitar cotización",
-      items: [
-        {
-          quote: "El equipo mantuvo claras las decisiones de alcance y comunicó cada checkpoint con anticipación.",
-          name: "Nombre del cliente",
-          projectType: "Residencial"
-        },
-        {
-          quote: "La coordinación entre equipos facilitó seguimiento de avances y ajustes rápidos.",
-          name: "Nombre del cliente",
-          projectType: "Comercial"
-        },
-        {
-          quote: "El enrutamiento a la división correcta fue rápido y el handoff se mantuvo ordenado.",
-          name: "Nombre del cliente",
-          projectType: "Industrial"
-        }
-      ]
-    },
     finalCta: {
       title: "¿Listo para enrutar tu proyecto al equipo correcto?",
       subtitle: "Comparte tu alcance y BoltWatts enruta tu solicitud con próximos pasos claros.",
@@ -1035,12 +891,12 @@ export const es = {
     }
   },
   projectsPage: {
-    title: "Proyectos que muestran cómo construimos—en residencial, comercial e industrial.",
-    subtitle: "Explora proyectos visuales de ejemplo con alcance claro y coordinación constante.",
+    title: "Proyectos de ejemplo: residencial, comercial e industrial.",
+    subtitle: "Ejemplos ilustrativos de trabajo residencial, comercial e industrial. No son proyectos terminados.",
     hero: {
       kicker: "Portafolio de proyectos",
-      title: "Proyectos que muestran cómo construimos—en residencial, comercial e industrial.",
-      subtitle: "Explora por división y etiquetas, luego enruta alcances similares al equipo correcto.",
+      title: "Proyectos de ejemplo: residencial, comercial e industrial.",
+      subtitle: "Ejemplos ilustrativos, no son proyectos terminados. Explora por división y etiquetas, y enruta un alcance similar al equipo correcto.",
       primaryCta: "Solicitar cotización",
       secondaryCta: "Explorar proyectos",
       searchLabel: "Buscador de proyectos",
@@ -1048,8 +904,8 @@ export const es = {
       searchAction: "Aplicar a la grilla"
     },
     featured: {
-      title: "Trabajo destacado",
-      subtitle: "Un recorrido visual rápido por proyectos placeholder seleccionados.",
+      title: "Ejemplos destacados",
+      subtitle: "Un recorrido visual rápido por ejemplos seleccionados.",
       previous: "Proyectos anteriores",
       next: "Siguientes proyectos"
     },
@@ -1130,93 +986,67 @@ export const es = {
       scope: "Alcance",
       approach: "Enfoque",
       challenges: "Retos",
-      outcome: "Resultado",
+      outcome: "Resultado esperado",
       servicesUsed: "Servicios utilizados",
       cta: "Solicitar cotización"
     },
     caseStudies: {
       "residential-layout-refresh": {
-        overview: "Caso de estudio placeholder enfocado en actualizar el flujo interior con secuencia y coordinación claras.",
+        overview: "Ejemplo ilustrativo, no es un proyecto terminado: caso enfocado en actualizar el flujo interior con secuencia y coordinación claras.",
         scope: ["Planificación de alineación interior", "Checkpoints de coordinación de acabados", "Plan de ejecución por espacios"],
         approach: ["Confirmar prioridades de alcance", "Secuenciar según ocupación", "Validar expectativas de handoff"],
         challenges: "Equilibrar uso activo de vivienda con accesos por fases.",
         outcome: "El alcance se entregó con transiciones documentadas y cierre coordinado."
       },
       "home-expansion-phasing": {
-        overview: "Caso de estudio placeholder para planificación de ampliación por fases y requisitos de handoff coordinado.",
+        overview: "Ejemplo ilustrativo, no es un proyecto terminado: caso para planificación de ampliación por fases y requisitos de handoff coordinado.",
         scope: ["Revisión de opciones de ampliación", "Mapa de staging y accesos", "Esquema de secuencia de oficios"],
         approach: ["Mapear checkpoints de decisión", "Alinear dependencias de acabados", "Revisar cambios antes de actuar"],
         challenges: "Mantener continuidad entre áreas existentes y nuevas.",
         outcome: "El plan por fases y notas de entrega facilitaron una ruta de ejecución predecible."
       },
       "tenant-space-alignment": {
-        overview: "Caso de estudio placeholder para adecuaciones comerciales alineadas con operación activa.",
+        overview: "Ejemplo ilustrativo, no es un proyecto terminado: caso para adecuaciones comerciales alineadas con operación activa.",
         scope: ["Planificación de adecuación para inquilino", "Ventanas de coordinación de agenda", "Dependencias entre oficios"],
         approach: ["Alinear con horario operativo", "Confirmar límites de alcance", "Secuenciar según ocupación"],
         challenges: "Coordinar ventanas de trabajo sin interrumpir actividades diarias.",
         outcome: "El proyecto avanzó por hitos con puntos de comunicación claros."
       },
       "office-modernization-wave": {
-        overview: "Caso de estudio placeholder para modernización de oficinas con coordinación por fases y cierre claro.",
+        overview: "Ejemplo ilustrativo, no es un proyecto terminado: caso para modernización de oficinas con coordinación por fases y cierre claro.",
         scope: ["Alcances de modernización", "Secuencia por ocupación", "Checklist de acabados y handoff"],
         approach: ["Revisar opciones de fase", "Coordinar zonas de trabajo", "Documentar avances por hito"],
         challenges: "Gestionar alcances paralelos en áreas de trabajo activas.",
         outcome: "Los equipos completaron fases con guía de cierre documentada."
       },
       "portfolio-coordination-cycle": {
-        overview: "Caso de estudio placeholder de coordinación de portafolio en múltiples frentes de trabajo.",
+        overview: "Ejemplo ilustrativo, no es un proyecto terminado: caso de coordinación de portafolio en múltiples frentes de trabajo.",
         scope: ["Ingreso multisede", "Cadencia de coordinación compartida", "Alineación de estatus entre frentes"],
         approach: ["Estandarizar ritmo de actualizaciones", "Revisar riesgos de dependencia", "Enrutar decisiones a equipos responsables"],
         challenges: "Mantener stakeholders alineados en alcances concurrentes.",
         outcome: "Un flujo único de coordinación mejoró visibilidad y consistencia de enrutamiento."
       },
       "facility-access-upgrade": {
-        overview: "Caso de estudio industrial placeholder para mejoras en instalación con accesos restringidos.",
+        overview: "Ejemplo ilustrativo, no es un proyecto terminado: caso industrial para mejoras en instalación con accesos restringidos.",
         scope: ["Planificación de accesos y staging", "Secuenciación de mejoras", "Checkpoints de coordinación"],
         approach: ["Mapear restricciones operativas", "Secuenciar por zonas críticas", "Registrar hitos de preparación"],
         challenges: "Secuenciar trabajo con ventanas de acceso cambiantes.",
         outcome: "Las fases avanzaron con checkpoints claros y continuidad de handoff."
       },
       "safety-retrofit-sequence": {
-        overview: "Caso de estudio industrial placeholder para retrofit coordinado con ejecución por etapas.",
+        overview: "Ejemplo ilustrativo, no es un proyecto terminado: caso industrial para retrofit coordinado con ejecución por etapas.",
         scope: ["Plan de retrofit", "Secuenciación por áreas prioritarias", "Notas de preparación de cierre"],
         approach: ["Revisar opciones por etapa", "Coordinar cambios antes de actuar", "Documentar handoff final"],
         challenges: "Mantener alineación conforme evolucionaron opciones de alcance.",
         outcome: "La entrega se mantuvo coordinada con documentación clara al cierre."
       },
       "shutdown-readiness-plan": {
-        overview: "Caso de estudio industrial placeholder centrado en preparación de parada y enrutamiento coordinado.",
+        overview: "Ejemplo ilustrativo, no es un proyecto terminado: caso industrial centrado en preparación de parada y enrutamiento coordinado.",
         scope: ["Checkpoints de preparación de parada", "Mapa de dependencias de alcance", "Estructura de handoff de recuperación"],
         approach: ["Definir responsables de ruta", "Secuenciar tareas previas", "Alinear comunicación de stakeholders"],
         challenges: "Balancear preparación con restricciones operativas activas.",
         outcome: "El plan de preparación clarificó decisiones de ruta y siguientes pasos."
       }
-    },
-    testimonials: {
-      title: "Los equipos usan BoltWatts para coordinar proyectos con alcance claro desde inicio hasta entrega.",
-      subtitle: "Testimonios placeholder enfocados en visibilidad, secuenciación y comunicación.",
-      controlsLabel: "Navegación de testimonios de proyectos",
-      previous: "Testimonio anterior",
-      next: "Siguiente testimonio",
-      ratingLabel: "Calificación placeholder",
-      cta: "Solicitar cotización",
-      items: [
-        {
-          quote: "Siempre supimos qué alcance estaba activo y qué seguía en cada checkpoint.",
-          name: "Nombre del cliente",
-          projectType: "Residencial"
-        },
-        {
-          quote: "Las actualizaciones se mantuvieron ordenadas y eso aceleró decisiones internas.",
-          name: "Nombre del cliente",
-          projectType: "Comercial"
-        },
-        {
-          quote: "Las ventanas de coordinación y notas de handoff ayudaron a mantener alineada la operación.",
-          name: "Nombre del cliente",
-          projectType: "Industrial"
-        }
-      ]
     },
     finalCta: {
       title: "¿Listo para enrutar un alcance similar?",
@@ -1239,17 +1069,10 @@ export const es = {
       "Revisa opciones disponibles y completa la solicitud.",
       "Confirma la aprobación y agenda el servicio."
     ],
-    promotionsTitle: "Promociones",
-    promotionsSubtitle: "Ofertas de ejemplo que el administrador puede actualizar.",
-    promotions: [
-      "Oferta estacional de actualización de sistema (placeholder)",
-      "Ahorro por paquete de mantenimiento (placeholder)",
-      "Bono de instalación por tiempo limitado (placeholder)"
-    ],
     ctaTitle: "¿Listo para conversar?",
     ctaText: "Te guiamos con opciones y próximos pasos.",
     ctaPrimary: "Contáctanos",
-    compliance: "Financing options may vary. Subject to approval."
+    compliance: "Las opciones de financiamiento pueden variar. Sujeto a aprobación."
   },
   maintenancePage: {
     title: "Planes de mantenimiento que protegen tu confort",
@@ -1320,7 +1143,7 @@ export const es = {
       primaryCta: "Solicitar cotización",
       secondaryCta: "Llamar ahora",
       reassurance: "Sin presión—comparte lo que ya tengas definido.",
-      imageAlt: "Placeholder del hero de contacto"
+      imageAlt: "Contacto de BoltWatts"
     },
     options: {
       title: "Opciones de contacto",
@@ -1349,7 +1172,7 @@ export const es = {
       honeypotLabel: "Empresa",
       legal: {
         smsConsentText:
-          "Al enviar este formulario, acepto recibir mensajes SMS de BoltWatts sobre mi solicitud de asistencia por accidente, actualizaciones de mi caso y coordinación de citas. La frecuencia de mensajes puede variar. Pueden aplicarse tarifas de mensajes y datos. Responde STOP para cancelar.",
+          "Al enviar este formulario, acepto recibir mensajes SMS de BoltWatts sobre mi solicitud de cotización, avances de mi proyecto y coordinación de citas. La frecuencia de mensajes puede variar. Pueden aplicarse tarifas de mensajes y datos. Responde STOP para cancelar.",
         linksPrefix: "También acepto la",
         privacyLabel: "Política de privacidad",
         andLabel: "y los",
@@ -1392,7 +1215,6 @@ export const es = {
         industrial: "Industrial"
       },
       timeframeOptions: ["Lo antes posible", "Próximos 1–2 meses", "Próximo trimestre", "En planificación"],
-      budgetRanges: ["No especificado", "Rango bajo placeholder", "Rango medio placeholder", "Rango alto placeholder"],
       validation: {
         requiredField: "Este campo es obligatorio.",
         invalidEmail: "Ingresa un correo válido.",
@@ -1417,8 +1239,8 @@ export const es = {
     },
     serviceArea: {
       title: "Área de servicio: Utah",
-      subtitle: "Los detalles del área de servicio se muestran aquí como contenido placeholder editable.",
-      imageAlt: "Mapa placeholder del área de servicio"
+      subtitle: "Dinos la dirección o el código postal de tu proyecto y confirmamos si podemos ayudarte.",
+      imageAlt: "Área de servicio en Utah"
     },
     faq: {
       title: "FAQ de contacto",
@@ -1450,11 +1272,6 @@ export const es = {
           id: "faq-plans",
           q: "¿Pueden trabajar con planos existentes?",
           a: "Sí, los planos existentes pueden usarse como referencia durante revisión y enrutamiento."
-        },
-        {
-          id: "faq-files",
-          q: "¿Puedo adjuntar archivos?",
-          a: "Sí, este formulario acepta archivos en el navegador como flujo placeholder del lado cliente."
         }
       ]
     },
@@ -1468,8 +1285,8 @@ export const es = {
     }
   },
   legalPages: {
-    templateNotice: "Aviso de plantilla: Reemplaza los placeholders y revísalo con asesoría legal.",
-    templateOnly: "Solo plantilla / No constituye asesoría legal.",
+    templateNotice: "Borrador: este documento está pendiente de revisión legal.",
+    templateOnly: "No constituye asesoría legal.",
     effectiveLabel: "Fecha de vigencia",
     updatedLabel: "Última actualización",
     tableOfContents: "Tabla de contenido",
@@ -1485,17 +1302,17 @@ export const es = {
       jurisdiction: "Jurisdicción"
     },
     privacy: {
-      title: "Plantilla de Política de privacidad | Placeholder",
-      description: "Contenido plantilla de política de privacidad para revisión y personalización.",
+      title: "Política de privacidad (borrador)",
+      description: "Borrador de cómo BoltWatts puede manejar la información de este sitio, pendiente de revisión legal.",
       heading: "Política de privacidad",
       intro:
-        "Esta plantilla explica, de forma general, cómo puede gestionarse la información cuando las personas usan este sitio y solicitan servicios. Reemplaza este contenido con tu política legal final después de una revisión profesional.",
+        "Este borrador explica, de forma general, cómo puede gestionarse la información cuando las personas usan este sitio y solicitan servicios. La versión final se publicará después de la revisión legal.",
       sections: [
         {
           id: "introduction",
           title: "Introducción y alcance",
           paragraphs: [
-            "Esta política se proporciona como plantilla y no es asesoría legal.",
+            "Esta política es un borrador y no es asesoría legal.",
             "Aplica a interacciones del sitio, solicitudes de cotización y comunicaciones generales relacionadas con este sitio web."
           ]
         },
@@ -1580,29 +1397,29 @@ export const es = {
           id: "changes-to-policy",
           title: "Cambios a esta política",
           paragraphs: [
-            "Esta plantilla puede revisarse conforme evolucionen las prácticas del sitio.",
+            "Este borrador puede revisarse conforme evolucionen las prácticas del sitio.",
             "Las actualizaciones deben incluir una fecha de última actualización renovada."
           ]
         },
         {
           id: "contact",
           title: "Contáctanos",
-          paragraphs: ["Para preguntas sobre la política, usa los datos de contacto placeholder hasta aprobar la versión legal final."]
+          paragraphs: ["Los datos de contacto se agregarán aquí cuando se apruebe la versión final."]
         }
       ]
     },
     terms: {
-      title: "Plantilla de Términos y condiciones | Placeholder",
-      description: "Contenido plantilla de términos y condiciones para revisión y personalización.",
+      title: "Términos y condiciones (borrador)",
+      description: "Borrador de los términos para usar el sitio de BoltWatts y solicitar servicios, pendiente de revisión legal.",
       heading: "Términos y condiciones",
       intro:
-        "Estos términos son una plantilla para interacciones del sitio y servicios, y deben revisarse con un profesional calificado antes de su uso en producción.",
+        "Estos términos son un borrador para el uso del sitio y los servicios, pendiente de revisión legal.",
       sections: [
         {
           id: "introduction",
           title: "Introducción y aceptación",
           paragraphs: [
-            "Al usar este sitio web, las personas reconocen estos términos plantilla como un marco preliminar.",
+            "Al usar este sitio web, las personas reconocen que estos términos son un borrador.",
             "Los términos definitivos exigibles requieren personalización y revisión legal."
           ]
         },
@@ -1635,7 +1452,7 @@ export const es = {
           title: "Pagos",
           paragraphs: [
             "Los términos de pago, calendario y métodos aplicables deben definirse en documentos finales de servicio.",
-            "Esta plantilla no define tarifas fijas ni estructuras de cobro."
+            "Este borrador no define tarifas fijas ni estructuras de cobro."
           ]
         },
         {
@@ -1643,7 +1460,7 @@ export const es = {
           title: "Descargo de garantías",
           paragraphs: [
             "El contenido del sitio se ofrece con fines informativos generales.",
-            "En esta plantilla no se establece garantía específica de desempeño, disponibilidad o resultado."
+            "En este borrador no se establece garantía específica de desempeño, disponibilidad o resultado."
           ]
         },
         {
@@ -1651,7 +1468,7 @@ export const es = {
           title: "Limitación de responsabilidad",
           paragraphs: [
             "En la medida permitida por la ley aplicable, la responsabilidad debe limitarse en términos finales personalizados para tu operación.",
-            "Esta plantilla no establece límites finales de responsabilidad."
+            "Este borrador no establece límites finales de responsabilidad."
           ]
         },
         {
@@ -1698,42 +1515,19 @@ export const es = {
           id: "changes-to-terms",
           title: "Cambios a los términos",
           paragraphs: [
-            "Los términos pueden revisarse con el tiempo, y la fecha de última actualización debe indicar la revisión más reciente de la plantilla."
+            "Los términos pueden revisarse con el tiempo, y la fecha de última actualización debe indicar la revisión más reciente."
           ]
         },
         {
           id: "contact",
           title: "Información de contacto",
           paragraphs: [
-            "Para preguntas sobre términos, usa la información de contacto placeholder hasta aprobar la versión legal final."
+            "Los datos de contacto se agregarán aquí cuando se apruebe la versión final."
           ]
         }
       ]
     }
   },
-  reviewsPage: {
-    title: "Reseñas de clientes",
-    subtitle: "Experiencias reales que resaltan lo más importante.",
-    highlightsTitle: "Lo que valoran los clientes",
-    highlights: [
-      "Comunicación clara y recomendaciones honestas",
-      "Llegadas puntuales y técnicos respetuosos",
-      "Mejoras de confort que perduran"
-    ],
-    cardsTitle: "Reseñas recientes",
-    cards: [
-      { name: "Taylor M.", text: "Respuesta rápida, explicación clara y reparación sin problemas." },
-      { name: "Jordan R.", text: "El equipo de instalación fue profesional y cuidadoso." },
-      { name: "Casey L.", text: "La visita de mantenimiento detectó un problema a tiempo." },
-      { name: "Morgan S.", text: "Equipo amable y pasos claros de principio a fin." },
-      { name: "Riley A.", text: "Gran experiencia desde la agenda hasta el seguimiento." },
-      { name: "Avery P.", text: "Servicio confiable y sin sorpresas." }
-    ],
-    ctaTitle: "¿Listo para agendar?",
-    ctaText: "Estamos listos para ayudar con reparaciones, instalaciones y mantenimiento.",
-    ctaPrimary: "Agendar servicio",
-    ctaSecondary: "Llamar"
-  }
 } as const;
 
 export type EsDict = typeof es;

@@ -2,7 +2,8 @@
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import { buildPath, withBasePath } from "../i18n/config";
-import { siteConfig } from "../config/site";
+import { localizedUrls, officialUrl } from "../lib/seo";
+import { SITE_URL, isIndexable, siteConfig } from "../config/site";
 import type { Lang, Dictionary } from "../i18n/config";
 import "../styles/globals.css";
 
@@ -15,44 +16,35 @@ interface Props {
 
 const { title = "BoltWatts", description = "", lang, dict } = Astro.props as Props;
 const homePath = buildPath(lang, "home");
-const site = Astro.site ?? new URL("https://www.boltwatts.com");
-const canonicalUrl = new URL(Astro.url.pathname, site);
+const canonicalUrl = officialUrl(Astro.url.pathname);
+const alternates = localizedUrls(Astro.url.pathname);
 const logoPath = withBasePath("/images/logo.png");
-const ogImageUrl = new URL(logoPath, site);
-const ogLocale = lang === "es" ? "es_ES" : "en_US";
+const ogImageUrl = `${SITE_URL}/images/logo.png`;
+const ogLocale = lang === "es" ? "es_US" : "en_US";
+// Solo datos reales: JSON.stringify omite lo que siga en `undefined`. Sin
+// dirección todavía no se declara como negocio local.
+const { street, locality, region, postalCode, country } = siteConfig.address;
+const hasAddress = Boolean(street && locality && region && postalCode);
 const organizationData = {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": hasAddress ? "GeneralContractor" : "Organization",
+  "@id": `${SITE_URL}/#organization`,
   name: dict.common.brand,
-  url: site.toString(),
-  logo: ogImageUrl.toString(),
+  url: `${SITE_URL}/`,
+  logo: ogImageUrl,
+  image: ogImageUrl,
   telephone: siteConfig.phoneNumber,
   email: siteConfig.email,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: siteConfig.address.street,
-    addressLocality: siteConfig.address.locality,
-    addressRegion: siteConfig.address.region,
-    postalCode: siteConfig.address.postalCode,
-    addressCountry: siteConfig.address.country,
-  },
-};
-const localBusinessData = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  name: dict.common.brand,
-  description,
-  url: canonicalUrl.toString(),
-  telephone: siteConfig.phoneNumber,
-  email: siteConfig.email,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: siteConfig.address.street,
-    addressLocality: siteConfig.address.locality,
-    addressRegion: siteConfig.address.region,
-    postalCode: siteConfig.address.postalCode,
-    addressCountry: siteConfig.address.country,
-  },
+  address: hasAddress
+    ? {
+        "@type": "PostalAddress",
+        streetAddress: street,
+        addressLocality: locality,
+        addressRegion: region,
+        postalCode,
+        addressCountry: country,
+      }
+    : undefined,
 };
 const showQuoteRouter = Astro.url.pathname === homePath || Astro.url.pathname === `${homePath}/`;
 const mainClass = showQuoteRouter ? "container-responsive pb-10" : "container-responsive py-10";
@@ -67,18 +59,21 @@ const mainClass = showQuoteRouter ? "container-responsive pb-10" : "container-re
     <meta name="description" content={description} />
     <link rel="icon" type="image/png" href={logoPath} />
     <link rel="apple-touch-icon" href={logoPath} />
-    <link rel="canonical" href={canonicalUrl.toString()} />
+    {!isIndexable && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" hreflang="en" href={alternates.en} />
+    <link rel="alternate" hreflang="es" href={alternates.es} />
+    <link rel="alternate" hreflang="x-default" href={alternates.en} />
     <title>{title}</title>
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content={canonicalUrl.toString()} />
+    <meta property="og:url" content={canonicalUrl} />
     <meta property="og:site_name" content={dict.common.brand} />
-    <meta property="og:image" content={ogImageUrl.toString()} />
+    <meta property="og:image" content={ogImageUrl} />
     <meta property="og:image:alt" content={dict.common.brand} />
     <meta property="og:locale" content={ogLocale} />
     <script type="application/ld+json" is:inline set:html={JSON.stringify(organizationData)}></script>
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(localBusinessData)}></script>
   </head>
   <body>
     <script is:inline define:vars={{ lang }}>

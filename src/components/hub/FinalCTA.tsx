@@ -1,8 +1,4 @@
-type SocialItem = {
-  id: "facebook" | "instagram" | "linkedin" | "youtube";
-  label: string;
-  href: string;
-};
+import type { SocialItem } from "../../lib/socials";
 
 type QuickLink = {
   label: string;
@@ -89,6 +85,7 @@ export default function FinalCTA({
           </div>
 
           <div className="grid gap-5 sm:gap-6">
+            {socials.length > 0 ? (
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.18em] text-white/90">{socialTitle}</p>
               <div className="mt-3 flex flex-wrap gap-2">
@@ -104,6 +101,7 @@ export default function FinalCTA({
                 ))}
               </div>
             </div>
+            ) : null}
 
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.18em] text-white/90">{quickLinksTitle}</p>

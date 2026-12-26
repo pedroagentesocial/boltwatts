@@ -1,13 +1,12 @@
 import { useMemo, useState } from "react";
 import type { Dictionary, Lang } from "../../i18n/config";
 import { buildPath } from "../../i18n/config";
-import { testimonialAvatar } from "../../lib/testimonialAvatars";
 import { siteConfig } from "../../config/site";
+import { socialItems } from "../../lib/socials";
 import { divisionSpotlights, servicesCatalog, type ServicesDivision } from "../../data/servicesCatalog";
 import ServiceCatalog from "./ServiceCatalog";
 import DivisionSpotlight from "./DivisionSpotlight";
 import HowWeWork from "./HowWeWork";
-import Testimonials from "../hub/Testimonials";
 import FinalCTA from "../hub/FinalCTA";
 
 type Props = {
@@ -52,11 +51,6 @@ export default function ServicesExperience({ dict, lang, contactPath }: Props) {
     };
   });
 
-  const testimonialsWithAvatars = dict.servicesPage.testimonials.items.map((item, index) => ({
-    ...item,
-    avatar: testimonialAvatar(index),
-  }));
-
   const quickLinks = [
     { label: dict.common.nav.services, href: buildPath(lang, "services") },
     { label: dict.common.nav.industrial, href: buildPath(lang, "industrial") },
@@ -64,12 +58,7 @@ export default function ServicesExperience({ dict, lang, contactPath }: Props) {
     { label: dict.common.nav.contact, href: buildPath(lang, "contact") },
   ];
 
-  const socialItems = [
-    { id: "facebook" as const, label: dict.home.finalCta.socialLabels.facebook, href: siteConfig.socialLinks.facebook },
-    { id: "instagram" as const, label: dict.home.finalCta.socialLabels.instagram, href: siteConfig.socialLinks.instagram },
-    { id: "linkedin" as const, label: dict.home.finalCta.socialLabels.linkedin, href: siteConfig.socialLinks.linkedin },
-    { id: "youtube" as const, label: dict.home.finalCta.socialLabels.youtube, href: siteConfig.socialLinks.youtube },
-  ];
+  const socials = socialItems(dict);
 
   return (
     <>
@@ -149,23 +138,6 @@ export default function ServicesExperience({ dict, lang, contactPath }: Props) {
         steps={dict.servicesPage.process.steps}
       />
 
-      <Testimonials
-        title={dict.servicesPage.testimonials.title}
-        subtitle={dict.servicesPage.testimonials.subtitle}
-        reviewsBadgeLabel={dict.common.googleReviews.badgeLabel}
-        reviewsMicrocopy={dict.common.googleReviews.microcopy}
-        reviewsLinkLabel={dict.common.googleReviews.linkLabel}
-        reviewsAriaLabel={dict.common.googleReviews.openLabel}
-        ariaLabel={dict.servicesPage.testimonials.controlsLabel}
-        previousLabel={dict.servicesPage.testimonials.previous}
-        nextLabel={dict.servicesPage.testimonials.next}
-        ctaLabel={dict.servicesPage.testimonials.cta}
-        contactPath={contactPath}
-        placeholderLabel={dict.home.imageFallback}
-        starsLabel={dict.servicesPage.testimonials.ratingLabel}
-        items={testimonialsWithAvatars}
-      />
-
       <FinalCTA
         title={dict.servicesPage.finalCta.title}
         subtitle={dict.servicesPage.finalCta.subtitle}
@@ -175,7 +147,7 @@ export default function ServicesExperience({ dict, lang, contactPath }: Props) {
         socialTitle={dict.servicesPage.finalCta.socialTitle}
         contactPath={contactPath}
         phoneHref={siteConfig.phoneHref}
-        socials={socialItems}
+        socials={socials}
         quickLinks={quickLinks}
       />
     </>

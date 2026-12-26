@@ -1,8 +1,8 @@
 import { useMemo, useState } from "react";
 import type { Dictionary, Lang } from "../../i18n/config";
 import { buildPath } from "../../i18n/config";
-import { testimonialAvatar } from "../../lib/testimonialAvatars";
 import { siteConfig } from "../../config/site";
+import { socialItems } from "../../lib/socials";
 import {
   catalogTags,
   divisionFilters,
@@ -13,7 +13,6 @@ import {
   type HomeTagId,
 } from "../../data/homeExperience";
 import ImageCard from "./ImageCard";
-import Testimonials from "./Testimonials";
 import FinalCTA from "./FinalCTA";
 import DivisionRouterSection from "./DivisionRouterSection";
 
@@ -48,11 +47,6 @@ export default function PostHeroExperience({ dict, lang, contactPath, projectsPa
     });
   }, [activeDivisionFilter, activeTag, serviceQuery, dict.home.services]);
 
-  const testimonialsWithAvatars = dict.home.testimonials.items.map((item, index) => ({
-    ...item,
-    avatar: testimonialAvatar(index),
-  }));
-
   const quickLinks = [
     { label: dict.common.nav.services, href: buildPath(lang, "services") },
     { label: dict.common.nav.industrial, href: buildPath(lang, "industrial") },
@@ -60,12 +54,7 @@ export default function PostHeroExperience({ dict, lang, contactPath, projectsPa
     { label: dict.common.nav.contact, href: buildPath(lang, "contact") },
   ];
 
-  const socialItems = [
-    { id: "facebook" as const, label: dict.home.finalCta.socialLabels.facebook, href: siteConfig.socialLinks.facebook },
-    { id: "instagram" as const, label: dict.home.finalCta.socialLabels.instagram, href: siteConfig.socialLinks.instagram },
-    { id: "linkedin" as const, label: dict.home.finalCta.socialLabels.linkedin, href: siteConfig.socialLinks.linkedin },
-    { id: "youtube" as const, label: dict.home.finalCta.socialLabels.youtube, href: siteConfig.socialLinks.youtube },
-  ];
+  const socials = socialItems(dict);
 
   return (
     <>
@@ -314,23 +303,6 @@ export default function PostHeroExperience({ dict, lang, contactPath, projectsPa
         </div>
       </section>
 
-      <Testimonials
-        title={dict.home.testimonials.title}
-        subtitle={dict.home.testimonials.subtitle}
-        reviewsBadgeLabel={dict.common.googleReviews.badgeLabel}
-        reviewsMicrocopy={dict.common.googleReviews.microcopy}
-        reviewsLinkLabel={dict.common.googleReviews.linkLabel}
-        reviewsAriaLabel={dict.common.googleReviews.openLabel}
-        ariaLabel={dict.home.testimonials.controlsLabel}
-        previousLabel={dict.home.testimonials.previous}
-        nextLabel={dict.home.testimonials.next}
-        ctaLabel={dict.home.testimonials.cta}
-        contactPath={contactPath}
-        placeholderLabel={dict.home.imageFallback}
-        starsLabel={dict.home.testimonials.ratingLabel}
-        items={testimonialsWithAvatars}
-      />
-
       <FinalCTA
         title={dict.home.finalCta.title}
         subtitle={dict.home.finalCta.subtitle}
@@ -340,7 +312,7 @@ export default function PostHeroExperience({ dict, lang, contactPath, projectsPa
         socialTitle={dict.home.finalCta.socialTitle}
         contactPath={contactPath}
         phoneHref={siteConfig.phoneHref}
-        socials={socialItems}
+        socials={socials}
         quickLinks={quickLinks}
       />
     </>

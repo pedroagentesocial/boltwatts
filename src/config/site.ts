@@ -1,32 +1,38 @@
+type Dato = string | undefined;
+
+/**
+ * Datos del negocio. Lo que todavía no existe se deja en `undefined`: así no se
+ * muestra ni se le manda a Google un dato inventado.
+ */
 export const siteConfig = {
-  COMPANY_LEGAL_NAME: "COMPANY_LEGAL_NAME",
-  CONTACT_EMAIL: "CONTACT_EMAIL",
-  CONTACT_PHONE: "CONTACT_PHONE",
-  BUSINESS_ADDRESS: "BUSINESS_ADDRESS",
-  EFFECTIVE_DATE: "EFFECTIVE_DATE",
-  LAST_UPDATED: "LAST_UPDATED",
-  WEBSITE_URL: "WEBSITE_URL",
-  JURISDICTION: "JURISDICTION",
-  phoneDisplay: "PHONE_PLACEHOLDER",
-  // Sin teléfono aún: dejamos el href indefinido para que los botones "Llamar"
-  // queden inertes (no marcan a un placeholder) hasta tener el número real.
-  phoneHref: undefined as string | undefined,
-  phoneNumber: "PHONE_PLACEHOLDER",
-  email: "EMAIL_PLACEHOLDER",
-  hoursDisplay: "HOURS_PLACEHOLDER",
+  /**
+   * Mientras sea `false`, todo el sitio lleva `noindex` y robots.txt no anuncia
+   * el mapa del sitio. Pasar a `true` cuando estén los datos de contacto, las
+   * páginas legales revisadas y los proyectos reales.
+   */
+  indexable: false as boolean,
+  // Sin teléfono, los botones "Llamar" quedan inertes.
+  phoneHref: undefined as Dato,
+  phoneNumber: undefined as Dato,
+  email: undefined as Dato,
   address: {
-    street: "ADDRESS_STREET_PLACEHOLDER",
-    locality: "LOCALITY_PLACEHOLDER",
-    region: "REGION_PLACEHOLDER",
-    postalCode: "POSTAL_PLACEHOLDER",
-    country: "COUNTRY_PLACEHOLDER",
+    street: undefined as Dato,
+    locality: undefined as Dato,
+    region: undefined as Dato,
+    postalCode: undefined as Dato,
+    country: "US",
   },
   socialLinks: {
-    instagram: "SOCIAL_INSTAGRAM",
-    facebook: "SOCIAL_FACEBOOK",
-    linkedin: "SOCIAL_LINKEDIN",
-    youtube: "SOCIAL_YOUTUBE",
+    instagram: undefined as Dato,
+    facebook: undefined as Dato,
+    linkedin: undefined as Dato,
+    youtube: undefined as Dato,
   },
-  GOOGLE_REVIEWS_URL: "GOOGLE_REVIEWS_URL",
-  licensedAndInsured: false,
-} as const;
+};
+
+/** Dominio oficial: canónicas, idiomas y mapa apuntan aquí, también desde GitHub Pages. */
+export const SITE_URL = "https://www.boltwatts.com";
+
+/** La copia de GitHub Pages nunca se indexa. */
+export const isIndexable =
+  siteConfig.indexable && (import.meta.env.BASE_URL || "/").replace(/\/+$/, "") === "";

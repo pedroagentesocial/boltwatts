@@ -30,7 +30,6 @@ export const routeMap = {
   financing: { en: "financing", es: "financiamiento" },
   maintenance: { en: "maintenance-plans", es: "planes-de-mantenimiento" },
   contact: { en: "contact", es: "contacto" },
-  reviews: { en: "reviews", es: "resenas" },
   privacyPolicy: { en: "privacy-policy", es: "politica-de-privacidad" },
   termsAndConditions: { en: "terms-and-conditions", es: "terminos-y-condiciones" },
 } as const;

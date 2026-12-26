@@ -1,12 +1,11 @@
 import { useState } from "react";
 import type { Dictionary, Lang } from "../../i18n/config";
 import { buildPath } from "../../i18n/config";
-import { testimonialAvatar } from "../../lib/testimonialAvatars";
 import { siteConfig } from "../../config/site";
+import { socialItems } from "../../lib/socials";
 import { industrialProjectPreviewImages } from "../../data/industrialExperience";
 import IndustrialCapabilities from "./IndustrialCapabilities";
 import HowWeWork from "../services/HowWeWork";
-import Testimonials from "../hub/Testimonials";
 import FinalCTA from "../hub/FinalCTA";
 import ImageCard from "../hub/ImageCard";
 
@@ -21,11 +20,6 @@ export default function IndustrialExperience({ dict, lang, contactPath, projects
   const [finderQuery, setFinderQuery] = useState("");
   const industrialProjectType = dict.home.quoteRouter.projectTypes[2];
 
-  const testimonialsWithAvatars = dict.industrialPage.testimonials.items.map((item, index) => ({
-    ...item,
-    avatar: testimonialAvatar(index),
-  }));
-
   const quickLinks = [
     { label: dict.common.nav.industrial, href: buildPath(lang, "industrial") },
     { label: dict.common.nav.services, href: buildPath(lang, "services") },
@@ -33,12 +27,7 @@ export default function IndustrialExperience({ dict, lang, contactPath, projects
     { label: dict.common.nav.contact, href: buildPath(lang, "contact") },
   ];
 
-  const socialItems = [
-    { id: "facebook" as const, label: dict.home.finalCta.socialLabels.facebook, href: siteConfig.socialLinks.facebook },
-    { id: "instagram" as const, label: dict.home.finalCta.socialLabels.instagram, href: siteConfig.socialLinks.instagram },
-    { id: "linkedin" as const, label: dict.home.finalCta.socialLabels.linkedin, href: siteConfig.socialLinks.linkedin },
-    { id: "youtube" as const, label: dict.home.finalCta.socialLabels.youtube, href: siteConfig.socialLinks.youtube },
-  ];
+  const socials = socialItems(dict);
 
   return (
     <>
@@ -166,23 +155,6 @@ export default function IndustrialExperience({ dict, lang, contactPath, projects
         </div>
       </section>
 
-      <Testimonials
-        title={dict.industrialPage.testimonials.title}
-        subtitle={dict.industrialPage.testimonials.subtitle}
-        reviewsBadgeLabel={dict.common.googleReviews.badgeLabel}
-        reviewsMicrocopy={dict.common.googleReviews.microcopy}
-        reviewsLinkLabel={dict.common.googleReviews.linkLabel}
-        reviewsAriaLabel={dict.common.googleReviews.openLabel}
-        ariaLabel={dict.industrialPage.testimonials.controlsLabel}
-        previousLabel={dict.industrialPage.testimonials.previous}
-        nextLabel={dict.industrialPage.testimonials.next}
-        ctaLabel={dict.industrialPage.testimonials.cta}
-        contactPath={contactPath}
-        placeholderLabel={dict.home.imageFallback}
-        starsLabel={dict.industrialPage.testimonials.ratingLabel}
-        items={testimonialsWithAvatars}
-      />
-
       <FinalCTA
         title={dict.industrialPage.finalCta.title}
         subtitle={dict.industrialPage.finalCta.subtitle}
@@ -192,7 +164,7 @@ export default function IndustrialExperience({ dict, lang, contactPath, projects
         socialTitle={dict.industrialPage.finalCta.socialTitle}
         contactPath={contactPath}
         phoneHref={siteConfig.phoneHref}
-        socials={socialItems}
+        socials={socials}
         quickLinks={quickLinks}
       />
     </>

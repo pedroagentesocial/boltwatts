@@ -1,6 +1,7 @@
 import type { Dictionary, Lang } from "../../i18n/config";
 import { buildPath, withBasePath } from "../../i18n/config";
 import { siteConfig } from "../../config/site";
+import { socialItems } from "../../lib/socials";
 import type { HubServiceCategory } from "../../data/hub";
 import ImageCard from "../hub/ImageCard";
 import FinalCTA from "../hub/FinalCTA";
@@ -29,12 +30,7 @@ export default function ContactExperience({ dict, lang, contactPath, serviceCate
     { label: dict.common.nav.about, href: buildPath(lang, "about") },
   ];
 
-  const socialItems = [
-    { id: "facebook" as const, label: dict.home.finalCta.socialLabels.facebook, href: siteConfig.socialLinks.facebook },
-    { id: "instagram" as const, label: dict.home.finalCta.socialLabels.instagram, href: siteConfig.socialLinks.instagram },
-    { id: "linkedin" as const, label: dict.home.finalCta.socialLabels.linkedin, href: siteConfig.socialLinks.linkedin },
-    { id: "youtube" as const, label: dict.home.finalCta.socialLabels.youtube, href: siteConfig.socialLinks.youtube },
-  ];
+  const socials = socialItems(dict);
 
   return (
     <>
@@ -119,7 +115,7 @@ export default function ContactExperience({ dict, lang, contactPath, serviceCate
         socialTitle={dict.contactPage.finalCta.socialTitle}
         contactPath={contactPath}
         phoneHref={siteConfig.phoneHref}
-        socials={socialItems}
+        socials={socials}
         quickLinks={quickLinks}
         quoteProjectType={defaultProjectType}
         quoteServiceId={defaultService}

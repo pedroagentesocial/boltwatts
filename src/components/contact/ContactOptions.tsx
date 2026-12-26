@@ -1,5 +1,6 @@
 import type { Dictionary } from "../../i18n/config";
 import { siteConfig } from "../../config/site";
+import { socialItems } from "../../lib/socials";
 
 type Props = {
   dict: Dictionary;
@@ -9,6 +10,7 @@ type Props = {
 };
 
 export default function ContactOptions({ dict, contactPath, projectType, serviceId }: Props) {
+  const socials = socialItems(dict);
   return (
     <section className="py-12 border-t border-bw-lightgray sm:py-14" aria-labelledby="contact-options-title">
       <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-gradient-to-br from-[#111827] via-[#1f2937] to-[#0f172a] p-4 shadow-[0_24px_60px_rgba(3,25,52,0.34)] sm:p-8">
@@ -20,7 +22,7 @@ export default function ContactOptions({ dict, contactPath, projectType, service
           </h2>
           <p className="mt-2 max-w-prose text-white/85">{dict.contactPage.options.subtitle}</p>
 
-      <div className="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
         <a
           href={siteConfig.phoneHref}
           className="rounded-2xl border border-white/30 bg-white/95 p-5 shadow-[0_12px_32px_rgba(3,25,52,0.15)] transition hover:-translate-y-0.5 hover:shadow-[0_16px_40px_rgba(3,25,52,0.2)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80"
@@ -36,32 +38,18 @@ export default function ContactOptions({ dict, contactPath, projectType, service
           <p className="mt-2 text-sm text-bw-gray">{dict.common.comingSoon}</p>
         </div>
 
-        <div className="rounded-2xl border border-white/30 bg-white/95 p-5 shadow-[0_12px_32px_rgba(3,25,52,0.15)]">
-          <p className="text-sm font-semibold text-bw-navy">{dict.contactPage.options.socialTitle}</p>
-          <div className="mt-3 flex items-center gap-2">
-            <a
-              href={siteConfig.socialLinks.facebook}
-              className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-bw-lightgray text-xs font-semibold text-bw-navy hover:bg-bw-lightblue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bw-primary/60"
-              aria-label={dict.home.finalCta.socialLabels.facebook}
-            >
-              f
-            </a>
-            <a
-              href={siteConfig.socialLinks.instagram}
-              className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-bw-lightgray text-xs font-semibold text-bw-navy hover:bg-bw-lightblue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bw-primary/60"
-              aria-label={dict.home.finalCta.socialLabels.instagram}
-            >
-              i
-            </a>
-            <a
-              href={siteConfig.socialLinks.linkedin}
-              className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-bw-lightgray text-xs font-semibold text-bw-navy hover:bg-bw-lightblue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bw-primary/60"
-              aria-label={dict.home.finalCta.socialLabels.linkedin}
-            >
-              in
-            </a>
+        {socials.length > 0 ? (
+          <div className="rounded-2xl border border-white/30 bg-white/95 p-5 shadow-[0_12px_32px_rgba(3,25,52,0.15)]">
+            <p className="text-sm font-semibold text-bw-navy">{dict.contactPage.options.socialTitle}</p>
+            <div className="mt-3 flex items-center gap-2">
+              {socials.map((social) => (
+                <a key={social.id} href={social.href} aria-label={social.label} className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-bw-lightgray text-xs font-semibold text-bw-navy hover:bg-bw-lightblue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bw-primary/60">
+                  {social.label.charAt(0)}
+                </a>
+              ))}
+            </div>
           </div>
-        </div>
+        ) : null}
 
         <a
           href={contactPath}

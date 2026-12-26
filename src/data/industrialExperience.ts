@@ -1,5 +1,4 @@
 import type { ServiceId } from "./hub";
-import { destinationUrls } from "../config/destinationUrls";
 import type { HubDestination } from "./hub";
 import { withBasePath } from "../i18n/config";
 
@@ -63,7 +62,7 @@ export const industrialCapabilities: IndustrialCapability[] = [
   {
     id: "industrial-coordination",
     serviceId: "project-management",
-    destination: { type: "external", url: destinationUrls.industrial.coordination },
+    destination: { type: "internal", route: "industrial" },
     image: media("/images/opt/project-management.webp"),
     tags: ["coordination", "upgrades"],
     popularity: 5,
