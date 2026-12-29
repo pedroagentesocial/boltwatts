@@ -78,7 +78,10 @@ const carouselLabels =
     class="relative left-1/2 right-1/2 w-screen min-h-[430px] -translate-x-1/2 overflow-hidden bg-black sm:min-h-[500px] lg:min-h-[560px] motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-4"
   >
     <div data-carousel-track class="absolute inset-0 z-20 flex h-full transition-transform duration-700 ease-in-out will-change-transform">
-      {heroSlides.map((slide, index) => (
+      {heroSlides.map((slide, index) => {
+        /* Un solo h1 por página: los demás videos llevan h2. */
+        const Titulo = index === 0 ? "h1" : "h2";
+        return (
         <div data-carousel-slide class="relative h-full min-w-full">
           <video
             class="absolute inset-0 h-full w-full object-cover"
@@ -103,7 +106,7 @@ const carouselLabels =
                   index === 0 ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
                 }`}
               >
-                <h1 class="text-[1.72rem] font-bold leading-tight text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)] min-[390px]:text-[1.95rem] sm:text-4xl lg:text-5xl">{slide.title}</h1>
+                <Titulo class="text-[1.72rem] font-bold leading-tight text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)] min-[390px]:text-[1.95rem] sm:text-4xl lg:text-5xl">{slide.title}</Titulo>
                 <p class="mt-3 max-w-prose text-sm text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)] min-[390px]:text-base sm:mt-4 sm:text-lg">{slide.subtitle}</p>
                 <div class="mt-5 flex flex-col gap-3 sm:mt-6 sm:flex-row sm:flex-wrap">
                   <a
@@ -124,7 +127,8 @@ const carouselLabels =
             </div>
           </div>
         </div>
-      ))}
+        );
+      })}
     </div>
 
     <button
