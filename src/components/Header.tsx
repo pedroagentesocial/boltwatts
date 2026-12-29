@@ -209,7 +209,7 @@ export default function Header({ lang, dict, currentPath }: Props) {
           <a href={buildPath(lang, "home")} className="flex items-center" aria-label={dict.common.brand}>
             <img src={withBasePath("/images/logo.png")} alt={dict.common.brand} className="h-12 w-auto object-contain brightness-0 invert" />
           </a>
-          <nav aria-label="Primary" className="hidden items-center gap-3 lg:flex">
+          <nav aria-label="Primary" className="hidden items-center gap-3 xl:flex">
             {navLinks.map(link => {
               const isActive = isLinkActive(link.href);
               return (
@@ -229,7 +229,7 @@ export default function Header({ lang, dict, currentPath }: Props) {
             })}
           </nav>
         </div>
-        <div className="hidden items-center gap-3 lg:flex">
+        <div className="hidden items-center gap-3 xl:flex">
           <button
             type="button"
             onClick={openCalendarModal}
@@ -259,7 +259,7 @@ export default function Header({ lang, dict, currentPath }: Props) {
             <span>{lang.toUpperCase()}</span>
           </button>
         </div>
-        <div className="flex items-center gap-2 lg:hidden">
+        <div className="flex items-center gap-2 xl:hidden">
           <button
             type="button"
             onClick={() => setIsOpen(prev => !prev)}
@@ -293,7 +293,7 @@ export default function Header({ lang, dict, currentPath }: Props) {
       </div>
       <div
         id="mobile-nav"
-        className={`lg:hidden overflow-hidden transition-all duration-200 motion-reduce:transition-none ${
+        className={`xl:hidden overflow-hidden transition-all duration-200 motion-reduce:transition-none ${
           isOpen ? "max-h-[520px] opacity-100" : "max-h-0 opacity-0 pointer-events-none"
         }`}
       >

@@ -24,8 +24,8 @@ const heroSlides = [
     primaryHref: contactPath,
     secondaryLabel: dict.home.heroCtas.secondary,
     secondaryHref: servicesPath,
-    src: withBasePath("/videos/hero2.mp4"),
-    fallbackSrc: withBasePath("/videos/hero2.mp4"),
+    src: withBasePath("/videos/hero2-web.mp4"),
+    srcMobile: withBasePath("/videos/hero2-movil.mp4"),
     poster: withBasePath("/images/opt/Residential-layout-refresh.webp"),
   },
   {
@@ -35,8 +35,8 @@ const heroSlides = [
     primaryHref: servicesPath,
     secondaryLabel: dict.common.nav.projects,
     secondaryHref: projectsPath,
-    src: withBasePath("/videos/hero1.mp4"),
-    fallbackSrc: withBasePath("/videos/hero1.mp4"),
+    src: withBasePath("/videos/hero1-web.mp4"),
+    srcMobile: withBasePath("/videos/hero1-movil.mp4"),
     poster: withBasePath("/images/opt/Office-modernization-wave.webp"),
   },
   {
@@ -46,8 +46,8 @@ const heroSlides = [
     primaryHref: aboutPath,
     secondaryLabel: dict.common.nav.contact,
     secondaryHref: contactPath,
-    src: withBasePath("/videos/hero3.mp4"),
-    fallbackSrc: withBasePath("/videos/hero3.mp4"),
+    src: withBasePath("/videos/hero3-web.mp4"),
+    srcMobile: withBasePath("/videos/hero3-movil.mp4"),
     poster: withBasePath("/images/opt/Facility-access-upgrade.webp"),
   },
 ];
@@ -75,28 +75,28 @@ const carouselLabels =
 >
   <section
     data-hero-carousel
-    class="relative left-1/2 right-1/2 w-screen min-h-[360px] -translate-x-1/2 overflow-hidden bg-black sm:min-h-[500px] lg:min-h-[560px] motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-4"
+    class="relative left-1/2 right-1/2 w-screen min-h-[430px] -translate-x-1/2 overflow-hidden bg-black sm:min-h-[500px] lg:min-h-[560px] motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-4"
   >
     <div data-carousel-track class="absolute inset-0 z-20 flex h-full transition-transform duration-700 ease-in-out will-change-transform">
       {heroSlides.map((slide, index) => (
         <div data-carousel-slide class="relative h-full min-w-full">
           <video
             class="absolute inset-0 h-full w-full object-cover"
-            autoplay
+            autoplay={index === 0}
             muted
             loop
             playsinline
-            preload={index === 0 ? "auto" : "metadata"}
+            preload={index === 0 ? "auto" : "none"}
             poster={slide.poster}
             aria-label={`${carouselLabels.slide} ${index + 1}`}
-            data-fallback-src={slide.fallbackSrc}
           >
+            <source src={slide.srcMobile} type="video/mp4" media="(max-width: 767px)" />
             <source src={slide.src} type="video/mp4" />
           </video>
           <div class="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/70 via-black/45 to-black/30"></div>
           <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-transparent"></div>
           <div class="container-responsive relative z-10">
-            <div class="grid min-h-[360px] items-end gap-6 py-6 sm:gap-8 sm:py-12 md:px-14 lg:min-h-[520px] lg:py-16 lg:px-16">
+            <div class="grid min-h-[430px] items-end gap-6 pb-12 pt-6 sm:min-h-[360px] sm:gap-8 sm:py-12 md:px-14 lg:min-h-[520px] lg:py-16 lg:px-16">
               <div
                 data-carousel-content
                 class={`max-w-xl transition-all duration-700 ease-out sm:max-w-2xl ${
@@ -177,20 +177,6 @@ const carouselLabels =
       const nextButton = carousel.querySelector('[data-carousel-next]');
       if (!(track instanceof HTMLElement) || dots.length === 0) return;
 
-      videos.forEach((video) => {
-        if (!(video instanceof HTMLVideoElement)) return;
-        video.addEventListener('error', () => {
-          const source = video.querySelector('source');
-          const fallbackSrc = video.dataset.fallbackSrc;
-          if (!(source instanceof HTMLSourceElement) || !fallbackSrc) return;
-          if (source.getAttribute('src') === fallbackSrc || video.dataset.fallbackApplied === 'true') return;
-          source.setAttribute('src', fallbackSrc);
-          video.dataset.fallbackApplied = 'true';
-          video.load();
-          video.play().catch(() => {});
-        });
-      });
-
       const totalSlides = dots.length;
       let currentIndex = 0;
       let autoSlideTimer;
@@ -208,6 +194,11 @@ const carouselLabels =
           content.classList.toggle('translate-y-0', isActive);
           content.classList.toggle('opacity-0', !isActive);
           content.classList.toggle('translate-y-4', !isActive);
+        });
+        // Solo corre (y se descarga) el video que se ve.
+        videos.forEach((video, index) => {
+          if (index === currentIndex) video.play().catch(() => {});
+          else video.pause();
         });
         dots.forEach((dot, index) => {
           const isActive = index === currentIndex;
