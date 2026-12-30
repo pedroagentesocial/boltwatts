@@ -173,19 +173,8 @@ export default function ContactForm({
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
-    const defaultWebhookUrl =
-      "https://services.leadconnectorhq.com/hooks/s3YxbcZjp8BD1NDGotxK/webhook-trigger/93765362-14b2-4ecb-b777-d2f9a1f78965";
-    const webhookUrl = String(import.meta.env.PUBLIC_GHL_WEBHOOK_URL ?? defaultWebhookUrl).trim();
-    if (!webhookUrl) {
-      setPopup({
-        isOpen: true,
-        title: dict.contactPage.form.popup.errorTitle,
-        message: dict.contactPage.form.validation.webhookUnavailable,
-        isError: true,
-      });
-      return;
-    }
-
+    /* El lead pasa por nuestro servidor (/api/contact), que filtra robots y
+       lo reenvía a GoHighLevel. Antes iba directo al webhook desde aquí. */
     setIsSubmitting(true);
     try {
       const payload = {
@@ -201,9 +190,10 @@ export default function ContactForm({
         source: "boltwatts-contact-form",
         pageUrl: window.location.href,
         submittedAt: new Date().toISOString(),
+        company: values.honeypot,
       };
 
-      const response = await fetch(webhookUrl, {
+      const response = await fetch("/api/contact", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
